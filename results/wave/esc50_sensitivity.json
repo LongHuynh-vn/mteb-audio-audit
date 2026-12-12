@@ -1,0 +1,33 @@
+{
+  "candidate_pairs": 42961,
+  "max_changes": 8,
+  "minimum_changes": 1,
+  "nonconstant_pairs": 42806,
+  "nonconstant_runs": 50096,
+  "runs_with_few_changes": {
+    "1": 32434,
+    "2": 17154,
+    "3": 237,
+    "4": 248,
+    "5": 8,
+    "6": 8,
+    "7": 6,
+    "8": 1
+  },
+  "same_source_pairs": 13,
+  "stock_all": {
+    "pairs": 16797,
+    "test_rows": 408,
+    "test_sources": 395
+  },
+  "stock_same_source": {
+    "pairs": 5,
+    "test_rows": 5,
+    "test_sources": 3
+  },
+  "stock_same_source_and_label": {
+    "pairs": 5,
+    "test_rows": 5,
+    "test_sources": 3
+  }
+}

@@ -1,0 +1,3125 @@
+{
+  "columns": [
+    "max_iter_100",
+    "retry_warnings_at_500"
+  ],
+  "full_check_sha256": "043c5bee036dede192bf9d928abab4dd8e2a98691c01c605d92bad2de46ea245",
+  "models": {
+    "vggish": {
+      "baseline_rows_verified": 480260,
+      "baseline_sha256": "25db50f3dbaa26324a03eb03defb8138e438881281db09c1755e0b984d7600ef",
+      "changed_embedding_rows": 8,
+      "matrix_sha256": "8b7edbef6fb6d057ab1558a23b07d7cd263a20c512770939fd213ab48c652e54",
+      "reencoded_values": {
+        "max_abs": 0.005260646343231201,
+        "unequal": 1024,
+        "values": 1024
+      },
+      "runs": [
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6669729354396441,
+              0.6669729354396441
+            ],
+            "soundfile": [
+              0.6669729354396441,
+              0.6669729354396441
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6817463549032837,
+              0.6817463549032837
+            ],
+            "soundfile": [
+              0.6817463549032837,
+              0.6817463549032837
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6105047369701356,
+              0.6105047369701356
+            ],
+            "soundfile": [
+              0.6105047369701356,
+              0.6105047369701356
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6298729360743147,
+              0.6298729360743147
+            ],
+            "soundfile": [
+              0.6298729360743147,
+              0.6298729360743147
+            ]
+          },
+          "prediction_changes": [
+            3,
+            3
+          ],
+          "protocol": "supplied",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6493322429036883,
+              0.6493322429036883
+            ],
+            "soundfile": [
+              0.6493322429036883,
+              0.6493322429036883
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "reset10",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6580401290118684,
+              0.6580401290118684
+            ],
+            "soundfile": [
+              0.6580401290118684,
+              0.6580401290118684
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6657136337796555,
+              0.6657136337796555
+            ],
+            "soundfile": [
+              0.6657136337796555,
+              0.6657136337796555
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6484224633818341,
+              0.6484224633818341
+            ],
+            "soundfile": [
+              0.6484224633818341,
+              0.6484224633818341
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "group5",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6147430506355314,
+              0.6147430506355314
+            ],
+            "soundfile": [
+              0.614855663248144,
+              0.614855663248144
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "supplied",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6518496674975951,
+              0.6518496674975951
+            ],
+            "soundfile": [
+              0.6517351199603671,
+              0.6517351199603671
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "reset10",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.662391624063769,
+              0.662391624063769
+            ],
+            "soundfile": [
+              0.662391624063769,
+              0.662391624063769
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6601001487741052,
+              0.6601001487741052
+            ],
+            "soundfile": [
+              0.6601001487741052,
+              0.6601001487741052
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6256269789283675,
+              0.6256269789283675
+            ],
+            "soundfile": [
+              0.6256269789283675,
+              0.6256269789283675
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6405550864374867,
+              0.6405550864374867
+            ],
+            "soundfile": [
+              0.6406676990500993,
+              0.6406676990500993
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "supplied",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.677168867185145,
+              0.677168867185145
+            ],
+            "soundfile": [
+              0.677168867185145,
+              0.677168867185145
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6665121881333472,
+              0.6665121881333472
+            ],
+            "soundfile": [
+              0.6665121881333472,
+              0.6665121881333472
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6717827517767327,
+              0.6717827517767327
+            ],
+            "soundfile": [
+              0.6717827517767327,
+              0.6717827517767327
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6199014379748362,
+              0.6199014379748362
+            ],
+            "soundfile": [
+              0.6199014379748362,
+              0.6199014379748362
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6219864514100794,
+              0.6219864514100794
+            ],
+            "soundfile": [
+              0.6218639023904714,
+              0.6218639023904714
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "supplied",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6646787295446146,
+              0.6646787295446146
+            ],
+            "soundfile": [
+              0.6646787295446146,
+              0.6646787295446146
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6645662569313717,
+              0.6645662569313717
+            ],
+            "soundfile": [
+              0.6645662569313717,
+              0.6645662569313717
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6747566602475459,
+              0.6747566602475459
+            ],
+            "soundfile": [
+              0.6747566602475459,
+              0.6747566602475459
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6432631688687727,
+              0.6432631688687727
+            ],
+            "soundfile": [
+              0.6432631688687727,
+              0.6432631688687727
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "group5",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6288337895297907,
+              0.6288337895297907
+            ],
+            "soundfile": [
+              0.6288337895297907,
+              0.6288337895297907
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6649069071902824,
+              0.6649069071902824
+            ],
+            "soundfile": [
+              0.6647923596530545,
+              0.6647923596530545
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "reset10",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6554040275884498,
+              0.6554040275884498
+            ],
+            "soundfile": [
+              0.6554040275884498,
+              0.6554040275884498
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6469286900600669,
+              0.6469286900600669
+            ],
+            "soundfile": [
+              0.6469286900600669,
+              0.6469286900600669
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6330670611245853,
+              0.6330670611245853
+            ],
+            "soundfile": [
+              0.6330670611245853,
+              0.6330670611245853
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6396086237231831,
+              0.6396086237231831
+            ],
+            "soundfile": [
+              0.6396086237231831,
+              0.6396086237231831
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6626223784472388,
+              0.6627369259844668
+            ],
+            "soundfile": [
+              0.6623932833727829,
+              0.6625078309100109
+            ]
+          },
+          "prediction_changes": [
+            6,
+            5
+          ],
+          "protocol": "reset10",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              3,
+              0
+            ],
+            "soundfile": [
+              3,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6595312796081123,
+              0.6595312796081123
+            ],
+            "soundfile": [
+              0.6594167976390224,
+              0.6595312796081123
+            ]
+          },
+          "prediction_changes": [
+            13,
+            7
+          ],
+          "protocol": "stock",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.674986804412211,
+              0.674986804412211
+            ],
+            "soundfile": [
+              0.6748723224431212,
+              0.674986804412211
+            ]
+          },
+          "prediction_changes": [
+            10,
+            4
+          ],
+          "protocol": "reset5",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6223087721644894,
+              0.6223087721644894
+            ],
+            "soundfile": [
+              0.6223087721644894,
+              0.6223087721644894
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6219562202968494,
+              0.6219562202968494
+            ],
+            "soundfile": [
+              0.6218416727596214,
+              0.6218416727596214
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "supplied",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6793409453710476,
+              0.6794554929082756
+            ],
+            "soundfile": [
+              0.6793409453710476,
+              0.6794554929082756
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              2,
+              0
+            ],
+            "soundfile": [
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.670865453524976,
+              0.670865453524976
+            ],
+            "soundfile": [
+              0.670865453524976,
+              0.670865453524976
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "stock",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6759034469825871,
+              0.6759034469825871
+            ],
+            "soundfile": [
+              0.6759034469825871,
+              0.6759034469825871
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6351247204338513,
+              0.6351247204338513
+            ],
+            "soundfile": [
+              0.6351247204338513,
+              0.6351247204338513
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6428018196219407,
+              0.6428018196219407
+            ],
+            "soundfile": [
+              0.6426949820151033,
+              0.6426949820151033
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "supplied",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6680032293493333,
+              0.6680032293493333
+            ],
+            "soundfile": [
+              0.6680032293493333,
+              0.6680032293493333
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6685726668725506,
+              0.6685726668725506
+            ],
+            "soundfile": [
+              0.6685726668725506,
+              0.6685726668725506
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.671094679735708,
+              0.671094679735708
+            ],
+            "soundfile": [
+              0.671094679735708,
+              0.671094679735708
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "reset5",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6121107629442979,
+              0.6121107629442979
+            ],
+            "soundfile": [
+              0.6121107629442979,
+              0.6121107629442979
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6387062322431405,
+              0.6387062322431405
+            ],
+            "soundfile": [
+              0.6387062322431405,
+              0.6387062322431405
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6678931378947893,
+              0.6678931378947893
+            ],
+            "soundfile": [
+              0.6678931378947893,
+              0.6678931378947893
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6573539584468481,
+              0.6573539584468481
+            ],
+            "soundfile": [
+              0.6573539584468481,
+              0.6573539584468481
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6641148203006824,
+              0.6641148203006824
+            ],
+            "soundfile": [
+              0.6641148203006824,
+              0.6641148203006824
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6408595064948519,
+              0.6408595064948519
+            ],
+            "soundfile": [
+              0.6408595064948519,
+              0.6408595064948519
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6432336954516173,
+              0.6432336954516173
+            ],
+            "soundfile": [
+              0.6432336954516173,
+              0.6432336954516173
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6715556446772093,
+              0.6715556446772093
+            ],
+            "soundfile": [
+              0.6715556446772093,
+              0.6715556446772093
+            ]
+          },
+          "prediction_changes": [
+            3,
+            3
+          ],
+          "protocol": "reset10",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6614803580807156,
+              0.6613658105434876
+            ],
+            "soundfile": [
+              0.6615949056179435,
+              0.6614803580807156
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "stock",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6648017776833596,
+              0.6648017776833596
+            ],
+            "soundfile": [
+              0.6648017776833596,
+              0.6648017776833596
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6352446445584019,
+              0.6352446445584019
+            ],
+            "soundfile": [
+              0.6352446445584019,
+              0.6352446445584019
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6422167170586183,
+              0.6423360488008616
+            ],
+            "soundfile": [
+              0.6422167170586183,
+              0.6423360488008616
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              2,
+              0
+            ],
+            "soundfile": [
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6670876354190423,
+              0.6670876354190423
+            ],
+            "soundfile": [
+              0.6670876354190423,
+              0.6670876354190423
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "yamnet": {
+      "baseline_rows_verified": 480260,
+      "baseline_sha256": "cd5afe5ea95ea0dfffce2b9205551eb4e0b9503a567a3e878dbaab71fecf73e1",
+      "changed_embedding_rows": 8,
+      "matrix_sha256": "484fbb7d3e025be11bcb51f1880b77002ce5dcb5f2ec7b14e1137512e3147433",
+      "reencoded_values": {
+        "max_abs": 0.023180902004241943,
+        "unequal": 2251,
+        "values": 8192
+      },
+      "runs": [
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7237759248221957,
+              0.7237759248221957
+            ],
+            "soundfile": [
+              0.7237759248221957,
+              0.7237759248221957
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7227453248278345,
+              0.7227453248278345
+            ],
+            "soundfile": [
+              0.7227453248278345,
+              0.7227453248278345
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6928496634059631,
+              0.6928496634059631
+            ],
+            "soundfile": [
+              0.6928496634059631,
+              0.6928496634059631
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6749368550899711,
+              0.6749368550899711
+            ],
+            "soundfile": [
+              0.6747077600155152,
+              0.6747077600155152
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "supplied",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7166732197294372,
+              0.7165588032534647
+            ],
+            "soundfile": [
+              0.7167877672666652,
+              0.7166733507906926
+            ]
+          },
+          "prediction_changes": [
+            3,
+            3
+          ],
+          "protocol": "reset10",
+          "seed": 42,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7155308625947543,
+              0.7155308625947543
+            ],
+            "soundfile": [
+              0.7155308625947543,
+              0.7155308625947543
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7244619642509398,
+              0.7244619642509398
+            ],
+            "soundfile": [
+              0.7244619642509398,
+              0.7244619642509398
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.686326748325226,
+              0.686326748325226
+            ],
+            "soundfile": [
+              0.686326748325226,
+              0.686326748325226
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6738220911386704,
+              0.6738220911386704
+            ],
+            "soundfile": [
+              0.6738220911386704,
+              0.6738220911386704
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7076233089821521,
+              0.7076233089821521
+            ],
+            "soundfile": [
+              0.7076233089821521,
+              0.7076233089821521
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "reset10",
+          "seed": 0,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7260658264765454,
+              0.7260658264765454
+            ],
+            "soundfile": [
+              0.7260658264765454,
+              0.7260658264765454
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7241164201632516,
+              0.7241164201632516
+            ],
+            "soundfile": [
+              0.7241164201632516,
+              0.7241164201632516
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.670177184779537,
+              0.670177184779537
+            ],
+            "soundfile": [
+              0.670177184779537,
+              0.670177184779537
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6982130826076866,
+              0.6982130826076866
+            ],
+            "soundfile": [
+              0.6982130826076866,
+              0.6982130826076866
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "supplied",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7167968104932884,
+              0.7167968104932884
+            ],
+            "soundfile": [
+              0.7167968104932884,
+              0.7167968104932884
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 1,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7245771674695485,
+              0.7245771674695485
+            ],
+            "soundfile": [
+              0.7245771674695485,
+              0.7245771674695485
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.734543524457899,
+              0.734543524457899
+            ],
+            "soundfile": [
+              0.734543524457899,
+              0.734543524457899
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7272048761712929,
+              0.7272048761712929
+            ],
+            "soundfile": [
+              0.7272048761712929,
+              0.7272048761712929
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6822382785499262,
+              0.6822382785499262
+            ],
+            "soundfile": [
+              0.6822382785499262,
+              0.6822382785499262
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7207986348659637,
+              0.7206840873287358
+            ],
+            "soundfile": [
+              0.7207986348659637,
+              0.7206840873287358
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 2,
+          "warnings": {
+            "datasets": [
+              1,
+              0
+            ],
+            "soundfile": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7284677840788758,
+              0.7284677840788758
+            ],
+            "soundfile": [
+              0.7284677840788758,
+              0.7284677840788758
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7293825251732475,
+              0.7293825251732475
+            ],
+            "soundfile": [
+              0.7293825251732475,
+              0.7293825251732475
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7006354208261454,
+              0.7006354208261454
+            ],
+            "soundfile": [
+              0.7006354208261454,
+              0.7006354208261454
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "group5",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6825250269125679,
+              0.6825250269125679
+            ],
+            "soundfile": [
+              0.6825250269125679,
+              0.6825250269125679
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "supplied",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7230856537728604,
+              0.7230856537728604
+            ],
+            "soundfile": [
+              0.7233146177860609,
+              0.7233146177860609
+            ]
+          },
+          "prediction_changes": [
+            4,
+            4
+          ],
+          "protocol": "reset10",
+          "seed": 3,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7217157739236827,
+              0.7217157739236827
+            ],
+            "soundfile": [
+              0.7217157739236827,
+              0.7217157739236827
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7067124069997922,
+              0.7067124069997922
+            ],
+            "soundfile": [
+              0.7067124069997922,
+              0.7067124069997922
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7118610139063465,
+              0.7118610139063465
+            ],
+            "soundfile": [
+              0.7118610139063465,
+              0.7118610139063465
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "group5",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.676634747563475,
+              0.676634747563475
+            ],
+            "soundfile": [
+              0.6767540793057184,
+              0.6767540793057184
+            ]
+          },
+          "prediction_changes": [
+            5,
+            5
+          ],
+          "protocol": "supplied",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7134661508095654,
+              0.7134661508095654
+            ],
+            "soundfile": [
+              0.7133516032723375,
+              0.7133516032723375
+            ]
+          },
+          "prediction_changes": [
+            4,
+            4
+          ],
+          "protocol": "reset10",
+          "seed": 4,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7189661084851072,
+              0.7189661084851072
+            ],
+            "soundfile": [
+              0.7189661084851072,
+              0.7189661084851072
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "stock",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7204531282886519,
+              0.7204531282886519
+            ],
+            "soundfile": [
+              0.7204531282886519,
+              0.7204531282886519
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.678311436853621,
+              0.678311436853621
+            ],
+            "soundfile": [
+              0.678311436853621,
+              0.678311436853621
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6808236793333418,
+              0.6808236793333418
+            ],
+            "soundfile": [
+              0.6808236793333418,
+              0.6808236793333418
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7325908713214383,
+              0.7325908713214383
+            ],
+            "soundfile": [
+              0.7325908713214383,
+              0.7325908713214383
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 5,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7387732594773826,
+              0.7387732594773826
+            ],
+            "soundfile": [
+              0.7387732594773826,
+              0.7387732594773826
+            ]
+          },
+          "prediction_changes": [
+            3,
+            3
+          ],
+          "protocol": "stock",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7234296594849885,
+              0.7234296594849885
+            ],
+            "soundfile": [
+              0.7234296594849885,
+              0.7234296594849885
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6917049092832026,
+              0.6917049092832026
+            ],
+            "soundfile": [
+              0.6917049092832026,
+              0.6917049092832026
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7031898099975219,
+              0.7031898099975219
+            ],
+            "soundfile": [
+              0.7031898099975219,
+              0.7031898099975219
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7262907567739011,
+              0.7262907567739011
+            ],
+            "soundfile": [
+              0.7262907567739011,
+              0.7262907567739011
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 6,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7257223805692757,
+              0.7257223805692757
+            ],
+            "soundfile": [
+              0.7257223805692757,
+              0.7257223805692757
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7234336591414114,
+              0.7234336591414114
+            ],
+            "soundfile": [
+              0.7234336591414114,
+              0.7234336591414114
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6810547421828027,
+              0.6810547421828027
+            ],
+            "soundfile": [
+              0.6810547421828027,
+              0.6810547421828027
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6796973594123056,
+              0.6796973594123056
+            ],
+            "soundfile": [
+              0.6796973594123056,
+              0.6796973594123056
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7292688616805723,
+              0.7292688616805723
+            ],
+            "soundfile": [
+              0.7292688616805723,
+              0.7292688616805723
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 7,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7166748954679958,
+              0.7166748954679958
+            ],
+            "soundfile": [
+              0.7166748954679958,
+              0.7166748954679958
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "stock",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7245803147401764,
+              0.7245803147401764
+            ],
+            "soundfile": [
+              0.7245803147401764,
+              0.7245803147401764
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7052204695858914,
+              0.7052204695858914
+            ],
+            "soundfile": [
+              0.7052204695858914,
+              0.7052204695858914
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6905891098497948,
+              0.6905891098497948
+            ],
+            "soundfile": [
+              0.6904697781075513,
+              0.6904697781075513
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "supplied",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7383213936529656,
+              0.7383213936529656
+            ],
+            "soundfile": [
+              0.7384359411901935,
+              0.7384359411901935
+            ]
+          },
+          "prediction_changes": [
+            1,
+            1
+          ],
+          "protocol": "reset10",
+          "seed": 8,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7136988232486259,
+              0.7136988232486259
+            ],
+            "soundfile": [
+              0.71346972817417,
+              0.71346972817417
+            ]
+          },
+          "prediction_changes": [
+            2,
+            2
+          ],
+          "protocol": "stock",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.687017705364326,
+              0.687017705364326
+            ],
+            "soundfile": [
+              0.687017705364326,
+              0.687017705364326
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset5",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.728467062829357,
+              0.728467062829357
+            ],
+            "soundfile": [
+              0.728467062829357,
+              0.728467062829357
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "group5",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.6984077724448857,
+              0.6984077724448857
+            ],
+            "soundfile": [
+              0.6984077724448857,
+              0.6984077724448857
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "supplied",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "fold_mean_accuracy": {
+            "datasets": [
+              0.7261819759319111,
+              0.7261819759319111
+            ],
+            "soundfile": [
+              0.7261819759319111,
+              0.7261819759319111
+            ]
+          },
+          "prediction_changes": [
+            0,
+            0
+          ],
+          "protocol": "reset10",
+          "seed": 9,
+          "warnings": {
+            "datasets": [
+              0,
+              0
+            ],
+            "soundfile": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rows_reencoded": [
+    6246,
+    6247,
+    6248,
+    6249,
+    6250,
+    6251,
+    6252,
+    8338
+  ]
+}

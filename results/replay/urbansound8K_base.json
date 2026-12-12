@@ -1,0 +1,428 @@
+[
+  {
+    "task": "UrbanSound8k",
+    "seed": 42,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "5a7b7799f6fd544a52ba4112b9e70a0b71f6c530a3a03d688a6b4028568ce341",
+        "test": "97790cf04039c185657069c012b27ac0a0fb9a7743c94a41e33624cb3a366e2f"
+      },
+      {
+        "fold": 2,
+        "support": "3af7c31799f1762dec2ac138f61cd9fc496a576c4ff9b449c63e83ce2b6e8bf6",
+        "test": "95a0686479c4d0dbb3be7c9c69793bf8c24909c63196ed79f5708c3db9b1b828"
+      },
+      {
+        "fold": 3,
+        "support": "c17fa2c61b05a328dbb6dc7d4fbfb04fc0fae86ed7467708dbf29a5800366be9",
+        "test": "cd0112637e28c1c72f87e898483b569a460df4cbe7f8cef1654a5e0328b6e8e4"
+      },
+      {
+        "fold": 4,
+        "support": "0248537690e7525828c2ea7e4399c75595fc2df99045855c5149e990dd1195a7",
+        "test": "1c57b7ba9f59f5197c8d16c5409f2b3e0380f02d554a6ff61b0d6c254831c4ba"
+      },
+      {
+        "fold": 5,
+        "support": "dba4ea1cfd8af6a28f033bd89fe95cea3a436f20aa99967e8dcac83cddc5a124",
+        "test": "349f2a1ea6779757761d7191458707f18ec6cb2d56fc2c128c9cb6bff5c5747a"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 0,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "3425aa12e8c4e3124217dbb9569658b3b12165357d83b35665763b601a8041f7",
+        "test": "c1e7ef5f94d21b1482e882c5caae3b0f2762796f7deeb06a449af3742d27ca56"
+      },
+      {
+        "fold": 2,
+        "support": "7d1524ea4a22227016ed8959fa9d1a1b240d8ae2a55493a8fb53c87b701c2940",
+        "test": "5f84f573a6bb49e1de71d44d5d3787c7292c43a8d6dd0a03fb9514fe16e9146c"
+      },
+      {
+        "fold": 3,
+        "support": "050aa2dc89d9c565add0f82c06328bd2a7c425a53f02c69f41a46bf29cdbb2f6",
+        "test": "de7a7597ccc23b751f12f509f79324cf9ad79afabf9b83b3ff5534c97b575591"
+      },
+      {
+        "fold": 4,
+        "support": "2ed9a930fd9bcf1755ae44b993adcca8151d83044b6f21aca6cf5ef3058910bf",
+        "test": "aafd6418de0361346e329b9432d9b2b458dfb8b085a77cdaa0737fbd86377d89"
+      },
+      {
+        "fold": 5,
+        "support": "4b2ad755d99fcb4ea8a2444a9ab1a59e7c81a4f3f6d8cf3467e51b09d751a4ce",
+        "test": "800de07fe80d8e207f4d01d1a52c1f41b9a501e953b150b438dc7e9430a6714e"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 1,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "c58e816f64819896a12ba4e97f735f5b860add386eb545dcc46130e71f36755c",
+        "test": "16718f7deb7863d5cb025273c62e031c10573bd4521436b40e451ad8b1f74ee8"
+      },
+      {
+        "fold": 2,
+        "support": "f0b28f4273d7a0185df36b9e7ae46573c9f29426bc646f1f82f69603e84653c4",
+        "test": "80c082c2af4056c246be8f80db49f5b6fa1e8ad704546302ab063a0ae0de2803"
+      },
+      {
+        "fold": 3,
+        "support": "d15345f08ebde35b0b4a71f9094a47b0d3ecfa5e2020813177f2e365a612bf53",
+        "test": "995eea1d8a1dcca35c0f141225b3672fc0f05839351bedd95a2ae67cd00b054e"
+      },
+      {
+        "fold": 4,
+        "support": "7562ded4748099e0c06f98d66e7b6c0e73ea5ac04a83801db55a27418b30e85e",
+        "test": "97124fd9d78e48d900fa1988c724dd13cdf37bdd384ef390ef621c27300cfa31"
+      },
+      {
+        "fold": 5,
+        "support": "0129574329fcd25429f9b4d7220645aff108b1e5847f5e2c23cdd741ad303a43",
+        "test": "39ceb3405e4608c60010456994fe3c9ebde2b254c35b9f013782164e5f7db4a9"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 2,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "f9ac08cd03f002be80e9a392d93ef024e0e51bf5deda9712a027b680a0032790",
+        "test": "2e7f69210f84d1d3bbc90e5d537c6de24558b4dc92e8f8caaf4ffb4d1d1180c9"
+      },
+      {
+        "fold": 2,
+        "support": "95ec5d73070ff15394328066f8e8667a6f0f3dd6c8b68546fc3590b83d353ea6",
+        "test": "a59b3356466dfb5be995a4d66e599e421d07044cff51b001cdf53c2a523372fc"
+      },
+      {
+        "fold": 3,
+        "support": "0b9f990f7dcffd16b2aa15fd60868edc91ade3e175942fb8ce5c4857b57bf2e7",
+        "test": "10428ce57b53b3d068663161fb107e4ba3d77d8a3b980e3cbe13bb9fbcd35321"
+      },
+      {
+        "fold": 4,
+        "support": "f7b3d82ebd6676b3795302a71ba94692df6e5bbbfa17df2ae5ef20714042a749",
+        "test": "e5c4b2b33cb8c99af9a7a4081217cb1a7646190ddf29b52a7fa9edbb32de41df"
+      },
+      {
+        "fold": 5,
+        "support": "b4338375e194e5fc10bf5b8da96c24fc2ef4261e0def1e5278970b04d8e3b985",
+        "test": "fd7ef853ac2a8b0f25d376d233082bef17bc5545d2e524606224d56095b7fadd"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 3,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "5849017f68627c943628e67703647951eb989986195b177e6972a7c6f3d126ee",
+        "test": "06bc2e159c19bfc2f4b79c5d42179835f679aa7d1a41a0818639ba78ba540794"
+      },
+      {
+        "fold": 2,
+        "support": "8b8dee4309be7c43d6e1342de8c0479a20dbdb695befcf03759bda05228a721e",
+        "test": "9abbbc5a682c493a68011a3f0926d3f8d2f5dc35d98857c249f6fac6d141894e"
+      },
+      {
+        "fold": 3,
+        "support": "cdf860d252431d2e7388ef0fcb248043ba374f9bee16e3053ab4d37b5dd1d1e8",
+        "test": "b227aeca637ff60f17c75d28cc4b119832db61c9754406c1a1867418b2204bcd"
+      },
+      {
+        "fold": 4,
+        "support": "12801ce36ca6d5de3d467d3c09fa1f691c8ca42d54516d4273cf89c931d10e4f",
+        "test": "4ff8d29f146f420932e0a27f2afd5eed41be52ba63b60379d161b1d90a797415"
+      },
+      {
+        "fold": 5,
+        "support": "81052e831df056cf697ef05b997f249db8d8c1c6839abadbbd3ec1b4d18a79f3",
+        "test": "94e144c8eea9c1aaf1b3912feda7aa25195a165f825e569548174b91ae1524bf"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 4,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "d816b08ed14be765d68cc38a3c134e79d8a7c439070b4b8cfd9395898b8cd5d3",
+        "test": "7ad44e8a4da5020f12b129f764302bb9c264784250ce2ca02249a53b5e1d7075"
+      },
+      {
+        "fold": 2,
+        "support": "83b87bf663d839ae91c78de873dd61509994c176ce1a7ee5c3adbb48e0116f13",
+        "test": "db32618e79926bdca0d06953e09110329287ff6fbda45d8015dffb406d7d1376"
+      },
+      {
+        "fold": 3,
+        "support": "b22c14758dc02ec972b647cc160817c3d3f3a9383c1b1b6866cd541b72ebd9c3",
+        "test": "f99e299400ba619b47f2cf65fd75e4e4b17342df21be3d5dab52ab292fab2d0c"
+      },
+      {
+        "fold": 4,
+        "support": "21a6b7f1b9cd83d5de26aadbad6c73f855bdc9b8c8c2feff7d8323ecc6cffb57",
+        "test": "08a9741a6706da43efdf997b1d1f422cd9db73ddf2f02e8081b8b27240aa58ee"
+      },
+      {
+        "fold": 5,
+        "support": "ef829b8186e09f7158770c0b8e1a2907365350bf1224096548d3182e4c563574",
+        "test": "a68073a155dcf33a442c75dad6efa21df2cbef524ceae8ddbc24341d15437b24"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 5,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "3f10404d3f02f3d2e02892078eeca35dfbae11ae966c5f512750eda692ffeddd",
+        "test": "ae1b9b8f2a73c2a3c7fbc0ee733f0749a057d59da7cf312bc9c6e41b7a23076a"
+      },
+      {
+        "fold": 2,
+        "support": "54ea6a416b7182a255718be931ecdfe1a172ed202b1c306e44a8766958917d3e",
+        "test": "4ad3e5d4ea39bdd9ec06414823651f98c39b6d57b6a360d6cb03c37de3e5a60f"
+      },
+      {
+        "fold": 3,
+        "support": "1a2ab5d206ccc7562be76dae944407c49e5146884c8b12ffbd974b003b00319f",
+        "test": "72f5377765046738f9367b0e7af48e5e88eac6e691c19d39e619e6e6b5ce79ec"
+      },
+      {
+        "fold": 4,
+        "support": "c48d195760038b4fd8fa40bb7ff9f53fab2ad301927f286d17d8568ff5e19b89",
+        "test": "63e75a8f574f3f691190ec80d03a4e8233c63d2b56fadd17ac45bbed444e9317"
+      },
+      {
+        "fold": 5,
+        "support": "c50084c02480c5c8c37968cc379b1359a4d8f8c8378a8358db298334b4d9629a",
+        "test": "f96628bee84ab6a0167a095efae61ba6b8fe31fde86bcfb98f3fb658ae185928"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 6,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "8011e47c22c10cc5bfc43fd2e0835b3cc13969aa683449602d858cf10f3acb1a",
+        "test": "df040f20e6fa3625d3ddefe1f48c422edacb9b650f8432617252457b9ac1b245"
+      },
+      {
+        "fold": 2,
+        "support": "db5c0abfb143e87a8e7eb007438bc8c491c2e4d2b11d8c3cb5675bc8527b60e1",
+        "test": "3406076ac361a5a8fae48ef0e7aa4d60afb62b2126a91ff56abcaec035491352"
+      },
+      {
+        "fold": 3,
+        "support": "3866965927c19fc5c2dc2d18480ad2a23fe8139021fe32a601f5543dc0f1e299",
+        "test": "6293355c1b5d0c31cc5ab4bbf0b6cd9ca8fe2ccc9ad0ee6c9cebbba3f3a24380"
+      },
+      {
+        "fold": 4,
+        "support": "aeeb02b00e0a7f64f2b32cdb4b6bd5389d41876b6edef38681dbe61581fe60da",
+        "test": "3a4fdefd5a6094c50de7018a4525cfc58fc3b94d03a7e21570f508a7715fad1b"
+      },
+      {
+        "fold": 5,
+        "support": "4dcf5d6f5782cd8cf086038ab8ff48a96fbe80ba0c76d8779ba98e9ba43ecc2e",
+        "test": "ce351beda5e230bee39f8f438134bb5e3f7b6a28e18687f0923d75c8d3cd68da"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 7,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "f7ed431bdae22cc667a7f991ee7d5d8fb6576722f5a2c9b254b1b2adee468cc7",
+        "test": "41b5dc6267d9d9bc9cc834d0c1967e789a3922b265f254ea8b95f885334aa34d"
+      },
+      {
+        "fold": 2,
+        "support": "bc4411e5cdab93db05581d76dfae251581578142258055fe655c0ea713e37cb4",
+        "test": "7d00615b51f77e1d71f34a5397196063fb2446a36629ffa98aee247766a25152"
+      },
+      {
+        "fold": 3,
+        "support": "3a2801eac704c0fa5f9754cf8dd591e55e82d15dcd9a7965a35993b19bb12458",
+        "test": "ba2b8ee77f95e2855a0b8e39d7596c45c4c73a62c338f3b210b543a81bcd7fc6"
+      },
+      {
+        "fold": 4,
+        "support": "e5bae6fbe91b437b2fdacf4b355a8c38e41956abd8e9c0520579870b82641b4d",
+        "test": "da92d855af78379c5a44286e8e41618351e50c7b242ec9782844c11979d75a8c"
+      },
+      {
+        "fold": 5,
+        "support": "9177eb5e57c9c600bc25a0f3e65eb1a03a20581f1af5807e6a6155e8554462da",
+        "test": "1f572fd5b6b4963d1e410cf8de96e25f53774b0adfc8bc81f055ab15b62db9e2"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 8,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "ad27f872cb3c71bbff9bd34d918a5c60653c6d70b9053efcc3226ce6dd556249",
+        "test": "40cabcdff92bb48db799362f3c90585bac03a75b477283cf7b26ed66b6081969"
+      },
+      {
+        "fold": 2,
+        "support": "3a48b798c3cd51f04d217e99ea76d00cd533ab427f1a9274dbc87fa6a127dd87",
+        "test": "e2cfcdbc91ba7b4e613dee7e041b7682d4a7218b07df2a77c240e298b45b040f"
+      },
+      {
+        "fold": 3,
+        "support": "5a3326357ba41b84b6b0d446f278bf272dd366112044b4e54997000f5849d86f",
+        "test": "b9dc0a2d3d50d5fc67bdb87a9fe3c1d484c7e3053e0ade9b0f6121e39a4220e1"
+      },
+      {
+        "fold": 4,
+        "support": "facf52c8222d36bb1a71f2b817a71c2d2f8a4281dd67976820250dd7fa64a909",
+        "test": "cb0ae3e895b7dadff26906ec1b8e162437e2a596b07b865dfd1198de38645e11"
+      },
+      {
+        "fold": 5,
+        "support": "62804e5bfa7cbf2a975f8c8fb983b2c28a925a25e0e15c9f7d477708e050af50",
+        "test": "07c978a49ad896a07eafd77747a20c374983c46f1ab78529862e4e0101d014c4"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 9,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "47a9c18889934bbf41815efa4915db2c6e15a1140db09cd15f86f509adbc9177",
+        "test": "9bb878a4e3a7b9c783b732eec1068a11a464d4b7fdd49382c88881aaaf954f10"
+      },
+      {
+        "fold": 2,
+        "support": "ecdadc7fc735d7cb6cefe5c8b5a3391ec5db90bbf448126fabbc07668a00fda9",
+        "test": "71c485af07722371d53b16c984d72608fe7c00cacf09bb041309559916d5f083"
+      },
+      {
+        "fold": 3,
+        "support": "3bd55143ff01a930588c8ad0222f4066034886ff134cdf76c59f4d087cebc288",
+        "test": "3af1af25b27539e5ce6fda391d691609137349a46b39f6ca73a1a1f2e76f622f"
+      },
+      {
+        "fold": 4,
+        "support": "59b26cd880b5fa79af7372968d91d94f21dcf56cfb939b5c98874ada6481d3c5",
+        "test": "783d4c4f0510720cb7aa32be9731126efdb08c89ea201b45f5a4a2726e4987f5"
+      },
+      {
+        "fold": 5,
+        "support": "1e17251200009e0aa2cdb23208381d9c985aab288c438e87342acfa974163ff7",
+        "test": "a1cd82e367cdb4daa31589018262a02b33947db05d96840b6f79224a8c0a1bb5"
+      }
+    ]
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 42,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "5a7b7799f6fd544a52ba4112b9e70a0b71f6c530a3a03d688a6b4028568ce341",
+        "test": "97790cf04039c185657069c012b27ac0a0fb9a7743c94a41e33624cb3a366e2f"
+      },
+      {
+        "fold": 2,
+        "support": "3af7c31799f1762dec2ac138f61cd9fc496a576c4ff9b449c63e83ce2b6e8bf6",
+        "test": "95a0686479c4d0dbb3be7c9c69793bf8c24909c63196ed79f5708c3db9b1b828"
+      },
+      {
+        "fold": 3,
+        "support": "c17fa2c61b05a328dbb6dc7d4fbfb04fc0fae86ed7467708dbf29a5800366be9",
+        "test": "cd0112637e28c1c72f87e898483b569a460df4cbe7f8cef1654a5e0328b6e8e4"
+      },
+      {
+        "fold": 4,
+        "support": "0248537690e7525828c2ea7e4399c75595fc2df99045855c5149e990dd1195a7",
+        "test": "1c57b7ba9f59f5197c8d16c5409f2b3e0380f02d554a6ff61b0d6c254831c4ba"
+      },
+      {
+        "fold": 5,
+        "support": "dba4ea1cfd8af6a28f033bd89fe95cea3a436f20aa99967e8dcac83cddc5a124",
+        "test": "349f2a1ea6779757761d7191458707f18ec6cb2d56fc2c128c9cb6bff5c5747a"
+      }
+    ],
+    "encoder": "yamnet",
+    "main_score": 0.7237759248221957,
+    "accuracy": 0.7237759248221957,
+    "prediction_sha256": "3486fe6d160c1ea8a065515da521f23b882c7edb3eb3414f8e1aefc4856136ff",
+    "warnings": 0
+  },
+  {
+    "task": "UrbanSound8k",
+    "seed": 42,
+    "protocol": "stock",
+    "trace": [
+      {
+        "fold": 1,
+        "support": "5a7b7799f6fd544a52ba4112b9e70a0b71f6c530a3a03d688a6b4028568ce341",
+        "test": "97790cf04039c185657069c012b27ac0a0fb9a7743c94a41e33624cb3a366e2f"
+      },
+      {
+        "fold": 2,
+        "support": "3af7c31799f1762dec2ac138f61cd9fc496a576c4ff9b449c63e83ce2b6e8bf6",
+        "test": "95a0686479c4d0dbb3be7c9c69793bf8c24909c63196ed79f5708c3db9b1b828"
+      },
+      {
+        "fold": 3,
+        "support": "c17fa2c61b05a328dbb6dc7d4fbfb04fc0fae86ed7467708dbf29a5800366be9",
+        "test": "cd0112637e28c1c72f87e898483b569a460df4cbe7f8cef1654a5e0328b6e8e4"
+      },
+      {
+        "fold": 4,
+        "support": "0248537690e7525828c2ea7e4399c75595fc2df99045855c5149e990dd1195a7",
+        "test": "1c57b7ba9f59f5197c8d16c5409f2b3e0380f02d554a6ff61b0d6c254831c4ba"
+      },
+      {
+        "fold": 5,
+        "support": "dba4ea1cfd8af6a28f033bd89fe95cea3a436f20aa99967e8dcac83cddc5a124",
+        "test": "349f2a1ea6779757761d7191458707f18ec6cb2d56fc2c128c9cb6bff5c5747a"
+      }
+    ],
+    "encoder": "vggish",
+    "main_score": 0.6669729354396441,
+    "accuracy": 0.6669729354396441,
+    "prediction_sha256": "b89f01df4a12135d91240ca909745d3489eddf454735c27d40de71fd3dde6066",
+    "warnings": 0
+  }
+]

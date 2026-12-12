@@ -1,0 +1,47 @@
+{
+  "checkpoint_sha256": "620b5feb079a97f7c884427f66cf9b281dca0725f46828eb019d01cacb7ae968",
+  "checkpoint_url": "https://github.com/w-hc/torch_audioset/releases/download/v0.1/yamnet.pth",
+  "dataset": "mteb/esc50",
+  "decoder": "soundfile float32, channel mean at native rate",
+  "device": "cpu",
+  "dtype": "float32",
+  "extractor_sha256": "eff02467d1f08d003743eee363ac2d63f23ee851d96a9b9d7ac4b677b9a3f3da",
+  "machine": "arm64",
+  "model": "google/yamnet",
+  "model_revision": "1",
+  "mteb_revision": "b3cba989d99f334fc076b3153e46172607e10535",
+  "revision": "31ea534771aaf92c116698355e5cdc2ffda4bb6d",
+  "row_sha256": "f5936daa8562deabbe0a6f29859071413b695c2b6785ecc9222de5cd2b354519",
+  "sha256": "05e2b1cfe211d1a573c53b1be834abb94ec335dcc7b271b405237476e9c1afb5",
+  "shape": [
+    2000,
+    1024
+  ],
+  "shards": [
+    {
+      "row_sha256": "066f586ae2e2d33c62f77242d1bb8d89a608ff7f009041c28a66821c297aff24",
+      "rows": 1000,
+      "shard": "train-00000-of-00002-2f1ab7b824ec751f.parquet",
+      "shard_sha256": "01fafd618bad0813b1c844466c35d0aea4ee02aeb0ffcde6e012ca48dcd38dbb"
+    },
+    {
+      "row_sha256": "8973849c50db70366881eb91173dfbb6d02e50733074c4462c101efd8da670e2",
+      "rows": 1000,
+      "shard": "train-00001-of-00002-27425e5c1846b494.parquet",
+      "shard_sha256": "57786179368a444868a98430314ce762876e170bed9636845773762b9e3ad62d"
+    }
+  ],
+  "system": "Darwin",
+  "versions": {
+    "datasets": "5.2.0",
+    "libsndfile": "1.2.2",
+    "mteb": "2.28.4",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "python": "3.15.2",
+    "soundfile": "0.14.0",
+    "torch": "2.15.0",
+    "torch-vggish-yamnet": "0.2.1",
+    "torchaudio": "2.11.1"
+  }
+}

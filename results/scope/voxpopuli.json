@@ -1,0 +1,156 @@
+{
+  "dataset": {
+    "path": "mteb/voxpopuli-mini",
+    "revision": "d5fb9661054ba250e2c03adeb9a702ad55e73f27"
+  },
+  "raw_rows": 500,
+  "rows": 500,
+  "dropped_rows": [],
+  "unique_waveforms": 500,
+  "confirmed_pairs": [],
+  "selected": {
+    "42": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "cafd892f5291cdf2ce3ca73973e32ecf2c517f2c0c8cf7cc08fbd98a32d1c6db"
+    },
+    "0": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "8ce35d2b638e9ad1d8eb407cbf1106988e7c050fac7e6a6e5475307ea8e7414e"
+    },
+    "1": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "cc4cc2f2036eff36ea7ba16119f15dbc80807f3803e500d231b0956042196b68"
+    },
+    "2": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "1edb956c7c312d93be322ffbf1cc700cf40e3ecedbcfba3786add3ae1d06c565"
+    },
+    "3": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "17ee2acb59d1e3d0fc3a55e2b0be647c8421ffb01eccc6e309f8d71d516b5fa0"
+    },
+    "4": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "50679930002b4343165e324c7d3ba4a5927eb98cf69b4426dd33960cd46077ea"
+    },
+    "5": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "eb1d1eec5a1eb297d3b64462549c4398ef23eaeb3d0ade81b8554fd8e002d99b"
+    },
+    "6": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "e695ebad854a5c6f0563148c770ed0c51b9d7a8be9b126fe3f503425d332e657"
+    },
+    "7": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "5645c9bdf5c535c495f6902c23cd594ce0bee39abb4f675a64a2e080a92f9220"
+    },
+    "8": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "1d3729d55a86eb674d8c7c2c11f661be3aa5f133469d7e1926c4ea8680756bb0"
+    },
+    "9": {
+      "test_rows": 0,
+      "pairs": [],
+      "verified_folds": 5,
+      "support_sizes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "split_sha256": "914f825b53d2adc217c6145f2bae93bd2642d30c075f20f1d02dc6125ba682f2"
+    }
+  }
+}

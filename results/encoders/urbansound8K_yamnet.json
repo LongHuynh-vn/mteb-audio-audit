@@ -1,0 +1,131 @@
+{
+  "checkpoint_sha256": "620b5feb079a97f7c884427f66cf9b281dca0725f46828eb019d01cacb7ae968",
+  "checkpoint_url": "https://github.com/w-hc/torch_audioset/releases/download/v0.1/yamnet.pth",
+  "dataset": "mteb/urbansound8K",
+  "decoder": "soundfile float32, channel mean at native rate",
+  "device": "cpu",
+  "dtype": "float32",
+  "extractor_sha256": "eff02467d1f08d003743eee363ac2d63f23ee851d96a9b9d7ac4b677b9a3f3da",
+  "machine": "arm64",
+  "model": "google/yamnet",
+  "model_revision": "1",
+  "mteb_revision": "b3cba989d99f334fc076b3153e46172607e10535",
+  "revision": "5b3867ddd7583a24871acdf6eb5494696ddd4cbc",
+  "row_sha256": "766cd43d15550014a4e2a9742746019e768ea39f6219abfae35f3ba6cbcfec6b",
+  "sha256": "484fbb7d3e025be11bcb51f1880b77002ce5dcb5f2ec7b14e1137512e3147433",
+  "shape": [
+    8732,
+    1024
+  ],
+  "shards": [
+    {
+      "row_sha256": "11684722d5e4da126fd6d48afa46fb6587e7e3911f94c3faa55f5883629ec673",
+      "rows": 546,
+      "shard": "train-00000-of-00016-e478d7cccca6a095.parquet",
+      "shard_sha256": "0d5652afc50227953e5b5a115671200960bb9ed84faf22c0e18b357aef75a9e8"
+    },
+    {
+      "row_sha256": "4df2ed78a18da253ad8aaa12941f6c2af65ce21807095e24082ca23a219ac2aa",
+      "rows": 546,
+      "shard": "train-00001-of-00016-299138aa39afaa06.parquet",
+      "shard_sha256": "8fedd416e5c4c142b870f247539fb9eccd4475fa173ca5e7c17a8225c2f9d42c"
+    },
+    {
+      "row_sha256": "a577cca5a69ef0d9aa11bab529d0ab4d8ebbac8368e3cec0478d134a7434ea59",
+      "rows": 546,
+      "shard": "train-00002-of-00016-887e0748205b6fa9.parquet",
+      "shard_sha256": "6c5f485475eaa8e98b34a60672e8ec84cd0f0273cea2d14d08548f170b9472ff"
+    },
+    {
+      "row_sha256": "558d596647524d2866aded547ad15491f98aea77ca5d94c408cc750128787bf5",
+      "rows": 546,
+      "shard": "train-00003-of-00016-691ee48aa53d9c1f.parquet",
+      "shard_sha256": "8dc6e499d56231506f9aa3200b9bb94efc9bf539bdcd39da36920530c0a4bdba"
+    },
+    {
+      "row_sha256": "dfc513f488f59ffd2322ce7e2f4cfca3064d34ceb6469bd599ee496080f2eeea",
+      "rows": 546,
+      "shard": "train-00004-of-00016-c0f37514d8e28a72.parquet",
+      "shard_sha256": "d4e26ae5b3e279f0594919ecb20e76ea066ae7c182257bed4b5859cabbabdb36"
+    },
+    {
+      "row_sha256": "b6e3c68b10a2ed2b19732ae3db580a05cf647c285ccbd4a96db7703cbfbd3727",
+      "rows": 546,
+      "shard": "train-00005-of-00016-55ef1a0a51149c01.parquet",
+      "shard_sha256": "818abd43a1438992128239f5dbf1237b050430eb989fd309e4fd7d079bdb7444"
+    },
+    {
+      "row_sha256": "ca297ef51a9f0370806525e53b15d7397dd09e9c7e6bad0abf7971d63ba07476",
+      "rows": 546,
+      "shard": "train-00006-of-00016-0ef363072505e6d5.parquet",
+      "shard_sha256": "749dee49857be2a193229df91841d23abe8ffff127c1df0ac86a59a1a5d164d4"
+    },
+    {
+      "row_sha256": "9912d83550a21ce99a87b7661e7fa1828524c0496429a0d1a697b1649d1dbefb",
+      "rows": 546,
+      "shard": "train-00007-of-00016-dfac173beb21e5db.parquet",
+      "shard_sha256": "1348812a6be8d78a049bf1213c34d6782e6793ac2b4c234d82a2d0e17bc8a576"
+    },
+    {
+      "row_sha256": "4b2f062f4e27ca7a1ab8dca74b4798682aa44e60e37987c724c5f768fa1da574",
+      "rows": 546,
+      "shard": "train-00008-of-00016-2744487f32f65d77.parquet",
+      "shard_sha256": "32eb6572ed50f24400eeb0c761401e910a221075a3e0881648b99611b30b4b38"
+    },
+    {
+      "row_sha256": "ddb863be1dbcf6c055473fce3f52d4013ef78e6a42b5954fe99fa73e3e5cace2",
+      "rows": 546,
+      "shard": "train-00009-of-00016-83fc7364d4798177.parquet",
+      "shard_sha256": "d2e2b72e46d02cfdd928211ae737c7027184974995da8e6762fb5645ca676da9"
+    },
+    {
+      "row_sha256": "7763775617bd6e44f2ac2468c73c10cb8809dbd3922eb02189c2d107187510bb",
+      "rows": 546,
+      "shard": "train-00010-of-00016-4c1d0e285ed77843.parquet",
+      "shard_sha256": "cfac54a5380864ca86f38f4bea1b26e0bd4bd0a21fa83d2e0a395606a7459be9"
+    },
+    {
+      "row_sha256": "6221cfb093e071c7cc63c1c17fd7f1cae730839f4b827dfaa6f180b6b9324b88",
+      "rows": 546,
+      "shard": "train-00011-of-00016-79d186503a26671b.parquet",
+      "shard_sha256": "f9bee19e8fdaee4e505ad7bc8a5ba7c1dce10aa154f4b66f2d04bb8b4d2992d8"
+    },
+    {
+      "row_sha256": "d9a5d41e9e17552583147b726be332d9bac38a9fc97e012d3120a2de0172a696",
+      "rows": 545,
+      "shard": "train-00012-of-00016-6aff88fdcca22918.parquet",
+      "shard_sha256": "055085e1b672d91c664b1328a5b8188f48bdb173dbe6c045fa36ccd17ad78e92"
+    },
+    {
+      "row_sha256": "859a388ec4206f107b8439df0641895128b6647a01c87557d33652a492e95ade",
+      "rows": 545,
+      "shard": "train-00013-of-00016-17d827b1a5be0423.parquet",
+      "shard_sha256": "eec11c50633940908af05ae1e3dd0a008b88def7b20a770010ad99ae3c0ed71d"
+    },
+    {
+      "row_sha256": "6e6b06f696b5059b1b26d5fcbbceda6a69608acd5e332db1b3a0cf4739001209",
+      "rows": 545,
+      "shard": "train-00014-of-00016-c630762df85f6cf4.parquet",
+      "shard_sha256": "4abfd51cea4659705f49ed27c729704fa6b7259b7975dbdfb3e5a5247940aadb"
+    },
+    {
+      "row_sha256": "1c6be1ffe2bba91ec23a881ff4ca943b522a1079a35dfebc8d01953b12f337ac",
+      "rows": 545,
+      "shard": "train-00015-of-00016-03506887d89adfc9.parquet",
+      "shard_sha256": "7cc13a2bcf86ce56e8b76bf1b7ee2ccb6f63690e494090e3450427007df46062"
+    }
+  ],
+  "system": "Darwin",
+  "versions": {
+    "datasets": "5.2.0",
+    "libsndfile": "1.2.2",
+    "mteb": "2.28.4",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "python": "3.15.2",
+    "soundfile": "0.14.0",
+    "torch": "2.15.0",
+    "torch-vggish-yamnet": "0.2.1",
+    "torchaudio": "2.11.1"
+  }
+}

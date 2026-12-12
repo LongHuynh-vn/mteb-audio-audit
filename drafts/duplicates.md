@@ -1,0 +1,8 @@
+I checked whether the duplicates already visible in the MAEB statistics actually cross the held-out boundary after the eight-shot sampler runs. I used [b3cba989](https://github.com/embeddings-benchmark/mteb/blob/b3cba989d99f334fc076b3153e46172607e10535/mteb/abstasks/classification.py#L357-L409), the task revisions at that commit and seed 42. Folds below are one-based, rows are zero-based.
+
+* In [GTZANGenre](https://huggingface.co/datasets/mteb/gtzan-genre/tree/53efa094d18619a4e2bf36123192ec7a01a7d1bf) I get 986 distinct decoded clips from 1,000 rows, consistent with the task statistics. Three held-out clips have identical full waveforms in the actual classifier supports. The test/support pairs are 666/645 in fold 3, 640/661 in fold 4 and 476/478 in fold 5. All three share labels. The count ranges from 0 to 4 across seeds 0 through 9. [Sturm's Table 2](https://arxiv.org/pdf/1306.1461#page=9) covers a larger set of repetitions by fingerprinting and listening.
+* In [SIBFLEURS](https://huggingface.co/datasets/mteb/sib-fleurs-multilingual-mini/tree/186b61175fbd77059f769b6bf1110d449a2ff311), subset `urd_Arab`, fold 2 holds out row 90 and selects row 97 for training. The 180,480 mono frames at 16 kHz match exactly. The category values differ, 5 and 6.
+
+These examples can affect predictions in different directions. Would it be useful to include selected-support duplicate counts when reviewing future task versions? I would keep existing scores intact and flag conflicting labels separately for source review.
+
+The [scope notes](https://github.com/LongHuynh-vn/mteb-audio-audit/blob/main/docs/scope.md) cover all 11 MAEB audio classification tasks and the waveform checks.

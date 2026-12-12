@@ -1,0 +1,59 @@
+{
+  "datasets": "5.2.0",
+  "embeddings": {
+    "vggish": {
+      "matrix_sha256": "56588924ecd5b6128d8276f916aab3010aa0cff101a83ef062acff610b55f0af",
+      "max_abs": 0.0,
+      "unequal": 0,
+      "values": 768
+    },
+    "yamnet": {
+      "matrix_sha256": "05e2b1cfe211d1a573c53b1be834abb94ec335dcc7b271b405237476e9c1afb5",
+      "max_abs": 0.0,
+      "unequal": 0,
+      "values": 6144
+    }
+  },
+  "ffmpeg": {
+    "ffmpeg_version": "9.0.2",
+    "libavcodec": [
+      63,
+      1,
+      102
+    ],
+    "libavfilter": [
+      12,
+      1,
+      102
+    ],
+    "libavformat": [
+      63,
+      1,
+      102
+    ],
+    "libavutil": [
+      61,
+      1,
+      102
+    ]
+  },
+  "formats": {
+    "PCM_16/1ch/44100Hz": 6
+  },
+  "row_sha256": "3d298f56cb9eb96ee0450ba55cf90b4ecc70a1e985d2c8bd889043f47ceb97db",
+  "rows": [
+    0,
+    500,
+    999,
+    1000,
+    1500,
+    1999
+  ],
+  "selection": "first, middle (n // 2), last per shard",
+  "torchcodec": "1.0.0",
+  "waveform": {
+    "max_abs": 0.0,
+    "unequal": 0,
+    "values": 1323000
+  }
+}

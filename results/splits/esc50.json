@@ -1,0 +1,380 @@
+{
+  "dataset": "mteb/esc50",
+  "revision": "31ea534771aaf92c116698355e5cdc2ffda4bb6d",
+  "rows": 2000,
+  "sources": 1524,
+  "sources_in_multiple_supplied_folds": [
+    131943,
+    134049,
+    209698,
+    234879
+  ],
+  "row_sha256": "f5936daa8562deabbe0a6f29859071413b695c2b6785ecc9222de5cd2b354519",
+  "metadata_sha256": "fc31b0c1b41720205583451caf2f0ae62bca48d870588e5b75c8122425ffa35b",
+  "supplied_fold_sizes": [
+    400,
+    400,
+    400,
+    400,
+    400
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "protocol": "stock",
+      "source": 272,
+      "source_and_label": 269,
+      "pairs": 323,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 42,
+      "protocol": "reset5",
+      "source": 262,
+      "source_and_label": 262,
+      "pairs": 313,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 42,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 42,
+      "protocol": "supplied",
+      "source": 2,
+      "source_and_label": 0,
+      "pairs": 2,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 0,
+      "protocol": "stock",
+      "source": 262,
+      "source_and_label": 260,
+      "pairs": 314,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 0,
+      "protocol": "reset5",
+      "source": 266,
+      "source_and_label": 261,
+      "pairs": 304,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 0,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 0,
+      "protocol": "supplied",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 1,
+      "protocol": "stock",
+      "source": 274,
+      "source_and_label": 273,
+      "pairs": 341,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 1,
+      "protocol": "reset5",
+      "source": 275,
+      "source_and_label": 274,
+      "pairs": 340,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 1,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 1,
+      "protocol": "supplied",
+      "source": 2,
+      "source_and_label": 0,
+      "pairs": 2,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 2,
+      "protocol": "stock",
+      "source": 284,
+      "source_and_label": 281,
+      "pairs": 337,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 2,
+      "protocol": "reset5",
+      "source": 271,
+      "source_and_label": 271,
+      "pairs": 340,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 2,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 2,
+      "protocol": "supplied",
+      "source": 2,
+      "source_and_label": 0,
+      "pairs": 2,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 3,
+      "protocol": "stock",
+      "source": 267,
+      "source_and_label": 267,
+      "pairs": 312,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 3,
+      "protocol": "reset5",
+      "source": 267,
+      "source_and_label": 264,
+      "pairs": 320,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 3,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 3,
+      "protocol": "supplied",
+      "source": 3,
+      "source_and_label": 0,
+      "pairs": 3,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 4,
+      "protocol": "stock",
+      "source": 284,
+      "source_and_label": 281,
+      "pairs": 329,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 4,
+      "protocol": "reset5",
+      "source": 283,
+      "source_and_label": 281,
+      "pairs": 329,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 4,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 4,
+      "protocol": "supplied",
+      "source": 2,
+      "source_and_label": 0,
+      "pairs": 2,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 5,
+      "protocol": "stock",
+      "source": 267,
+      "source_and_label": 264,
+      "pairs": 311,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 5,
+      "protocol": "reset5",
+      "source": 266,
+      "source_and_label": 264,
+      "pairs": 316,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 5,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 5,
+      "protocol": "supplied",
+      "source": 3,
+      "source_and_label": 0,
+      "pairs": 3,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 6,
+      "protocol": "stock",
+      "source": 278,
+      "source_and_label": 277,
+      "pairs": 338,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 6,
+      "protocol": "reset5",
+      "source": 254,
+      "source_and_label": 251,
+      "pairs": 290,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 6,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 6,
+      "protocol": "supplied",
+      "source": 3,
+      "source_and_label": 0,
+      "pairs": 3,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 7,
+      "protocol": "stock",
+      "source": 237,
+      "source_and_label": 236,
+      "pairs": 282,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 7,
+      "protocol": "reset5",
+      "source": 258,
+      "source_and_label": 256,
+      "pairs": 313,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 7,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 7,
+      "protocol": "supplied",
+      "source": 4,
+      "source_and_label": 0,
+      "pairs": 4,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 8,
+      "protocol": "stock",
+      "source": 256,
+      "source_and_label": 255,
+      "pairs": 296,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 8,
+      "protocol": "reset5",
+      "source": 243,
+      "source_and_label": 243,
+      "pairs": 289,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 8,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 8,
+      "protocol": "supplied",
+      "source": 3,
+      "source_and_label": 0,
+      "pairs": 3,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 9,
+      "protocol": "stock",
+      "source": 248,
+      "source_and_label": 248,
+      "pairs": 294,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 9,
+      "protocol": "reset5",
+      "source": 265,
+      "source_and_label": 264,
+      "pairs": 315,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 9,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": null
+    },
+    {
+      "seed": 9,
+      "protocol": "supplied",
+      "source": 1,
+      "source_and_label": 0,
+      "pairs": 1,
+      "nominal_overlap": null
+    }
+  ],
+  "reference": {
+    "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/meta/esc50.csv",
+    "sha256": "ca660da60191a97de289983a05821c9382d852a38a2ba8428980816b68cf6246",
+    "matched_all_columns": 2000
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "added_beta_tasks": [
+    "ESC50.v2",
+    "UrbanSound8k.v2"
+  ],
+  "benchmark_membership": {
+    "ESC50": [],
+    "ESC50.v2": [],
+    "UrbanSound8KT2ARetrieval": [
+      "MAEB(v1)"
+    ],
+    "UrbanSound8k": [],
+    "UrbanSound8k.v2": []
+  },
+  "patch_sha256": {
+    "01-predefined-folds.patch": "9133c116edacfbffcb76248922c69902651a78a6c10f21a276525d2d6c5b2824",
+    "02-audio-tasks.patch": "f8423efa396b54b27c35a9faeed671bb7ee7782c04a179739416dfbcd3153687"
+  },
+  "revision": "b3cba989d99f334fc076b3153e46172607e10535",
+  "unchanged": {
+    "benchmarks": {
+      "count": 87,
+      "sha256": "8b4579d821e219790a13e09a0262a099f4f31fb094fab3140e980a7220823483"
+    },
+    "default": {
+      "count": 1584,
+      "sha256": "8aca79f2d9a907824eba480ee5948533accc433d67eb3b0b76e4834b593f3d39"
+    },
+    "tasks": {
+      "count": 2127,
+      "sha256": "9d425bf3d8d2f874b3bf06250a8c186ff4057adfb12ab7a6ce505b1e14e0599e"
+    }
+  }
+}

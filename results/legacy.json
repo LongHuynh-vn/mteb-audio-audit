@@ -1,0 +1,485 @@
+{
+  "fixture_rows": 137,
+  "folds": 233,
+  "identical": {
+    "AESDD": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "AVMemeAudioVideoClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "category",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "AVMemeVideoClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "category",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "BeijingOpera": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "BirdCLEF": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "primary_label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "BreakfastClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "CREMA_D": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "ESC50": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "target"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "GTZANGenre": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "GunshotTriangulation": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "HumanAnimalCartoonV": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "action",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "HumanAnimalCartoonVA": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "action",
+        "audio",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "IEMOCAPEmotion": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "emotion"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "IEMOCAPGender": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "gender_id"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "INatSounds": {
+      "all_metrics_sha256": "b6bb474e824ac635a765b7b1fbb148a297f5a0c26ef642a662522e5be0871b04",
+      "folds": 3,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.393719806763285,
+      "ordered_support_test_predictions_sha256": "3a605ea0036efc153ffc91eb24b38235fa8cc5458c9b3903bf8919a51d29bcf1"
+    },
+    "Kinetics600V": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "Kinetics600VA": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "Kinetics700V": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "Kinetics700VA": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "LibriCount": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "MELDAudioVideoClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "emotion",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "MELDVideoClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "emotion",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "MInDS14": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "intent_class"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "MridinghamStroke": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "MridinghamTonic": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "MusicAVQACLSAudioVideoClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "MusicAVQACLSVideoClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "RAVDESSAVClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "emotion",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "RAVDESSVClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "emotion",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "SIBFLEURS": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "category"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "SciRepEvalBiomimicryClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "text"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "SciRepEvalDRSMClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "text"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "SciRepEvalMeSHDescriptorsClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "text"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "SomethingSomethingV2Classification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "SpokeNEnglish": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "SpokenQAForIC": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "TUTAcousticScenes": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "scene_label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "UrbanSound8k": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "classID"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "VGGSoundV": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "VGGSoundVA": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "VoxCelebSA": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "VoxLingua107_Top10": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "label"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "VoxPopuliAccentID": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "accent",
+        "audio"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "VoxPopuliGenderID": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "gender_id"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "VoxPopuliLanguageID": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "language"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "WorldSenseAudioVideoClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "audio",
+        "domain",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    },
+    "WorldSenseVideoClassification": {
+      "all_metrics_sha256": "48f2eb5c3cb6bd48f77c1c2465682d0041154bb0925f7d17efbe1170b5fdc64b",
+      "folds": 5,
+      "input_fields": [
+        "domain",
+        "video"
+      ],
+      "main_score": 0.46613756613756613,
+      "ordered_support_test_predictions_sha256": "178dd26a05ba0a3b6e5dacd5b72f8600ecf0584292e17b8681fb69750876e0c0"
+    }
+  },
+  "seed": 42,
+  "synthetic": true,
+  "tasks": 47
+}

@@ -1,0 +1,52 @@
+{
+  "row_sha256": "4cceec5ed6464f326572e9391a4104fbe057468333e3397db88c2c1fd222012f",
+  "sha256": "64a30d6697b37ee217b3fc4762fbdd71f439055082d2e99d25c9f7a7c0c9cd98",
+  "shape": [
+    1000,
+    128
+  ],
+  "shards": [
+    {
+      "checkpoint_sha256": "39864cf0708c26379fb2727b9146ca3b13f8500a7124ad1d9ac34b9afe8432c0",
+      "extractor_sha256": "eff02467d1f08d003743eee363ac2d63f23ee851d96a9b9d7ac4b677b9a3f3da",
+      "model": "vggish",
+      "mteb_revision": "b3cba989d99f334fc076b3153e46172607e10535",
+      "revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
+      "row_sha256": "49ff53c0f8729d9fb69ec3c59bc6ac795270c251e8318e1032842e3223f38aaf",
+      "shape": [
+        334,
+        128
+      ],
+      "shard": "train-00000-of-00003.parquet",
+      "shard_sha256": "12f1bd7c24e881481734ed6861539eb8e1b6e9548dff3c6ed04002ed616cd37e"
+    },
+    {
+      "checkpoint_sha256": "39864cf0708c26379fb2727b9146ca3b13f8500a7124ad1d9ac34b9afe8432c0",
+      "extractor_sha256": "eff02467d1f08d003743eee363ac2d63f23ee851d96a9b9d7ac4b677b9a3f3da",
+      "model": "vggish",
+      "mteb_revision": "b3cba989d99f334fc076b3153e46172607e10535",
+      "revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
+      "row_sha256": "92b4f9b4925d67cc887e866fe9e3b9f5f026e3f23e9317a28a4ca73cc0d9ec34",
+      "shape": [
+        333,
+        128
+      ],
+      "shard": "train-00001-of-00003.parquet",
+      "shard_sha256": "47a8c4d11f723dcddfb77c9b81479d37ba8be509a9291b906e2e9cabdd8c2ad4"
+    },
+    {
+      "checkpoint_sha256": "39864cf0708c26379fb2727b9146ca3b13f8500a7124ad1d9ac34b9afe8432c0",
+      "extractor_sha256": "eff02467d1f08d003743eee363ac2d63f23ee851d96a9b9d7ac4b677b9a3f3da",
+      "model": "vggish",
+      "mteb_revision": "b3cba989d99f334fc076b3153e46172607e10535",
+      "revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
+      "row_sha256": "d80558422c30e7ab11b7a8efa4db2d6324a8cb4d12cabfa05a76cb3654d38c75",
+      "shape": [
+        333,
+        128
+      ],
+      "shard": "train-00002-of-00003.parquet",
+      "shard_sha256": "b61360ae2d081cd0f6671d10eddbba9a66a8985b2434f7466dca824217e35612"
+    }
+  ]
+}

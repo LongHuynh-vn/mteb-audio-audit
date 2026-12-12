@@ -1,0 +1,54 @@
+[project]
+name = "mteb-audio-audit"
+version = "0.1.0"
+requires-python = "==3.15.*"
+dependencies = [
+    "mteb",
+    "numpy==2.5.5",
+    "pyarrow==26.0.1",
+    "requests==2.34.2",
+    "scikit-learn==1.10.0",
+    "scipy==1.18.1",
+    "soundfile==0.14.0",
+    "torch==2.15.0",
+    "torchaudio==2.11.1",
+    "torch-vggish-yamnet==0.2.1",
+    "torchcodec==1.0.0",
+    "pytest>=9",
+    "pytest-rerunfailures",
+    "ruff==0.16.0",
+    "pillow",
+    "bibtexparser>=2.0.0,<3.0.0",
+    "mypy==2.4.1",
+    "ty==1.2.0",
+]
+
+[tool.uv.sources]
+mteb = { path = ".local/upstream", editable = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Only the mandatory requirements of the exact source pin enter the lock.
+[[tool.uv.dependency-metadata]]
+name = "mteb"
+version = "2.28.4"
+requires-python = ">=3.11,<3.16"
+requires-dist = [
+    "datasets>=2.19.0",
+    "numpy>=1.23.0,<3.0.0",
+    "requests>=2.26.0",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.14.0",
+    "sentence_transformers>=3.0.0",
+    "transformers>=4.40.0,<6.0.0",
+    "typing-extensions>=4.5.0",
+    "torch>=2.0.0",
+    "tqdm>1.0.0",
+    "rich>=13.0.0",
+    "pytrec-eval-terrier>=0.5.6",
+    "pydantic>=2.11.0",
+    "polars>=1.0.0",
+    "pandas; python_version < '3.15'",
+    "pandas>=3.0.6; python_version >= '3.15'"
+]

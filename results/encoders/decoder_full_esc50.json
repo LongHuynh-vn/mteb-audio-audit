@@ -1,0 +1,49 @@
+{
+  "comparable_rows": 2000,
+  "dataset": "mteb/esc50",
+  "datasets": "5.2.0",
+  "dtypes_soundfile_datasets": {
+    "float32/float32": 2000
+  },
+  "excluded_rows_by_reason": {},
+  "ffmpeg": {
+    "ffmpeg_version": "9.0.2",
+    "libavcodec": [
+      63,
+      1,
+      102
+    ],
+    "libavfilter": [
+      12,
+      1,
+      102
+    ],
+    "libavformat": [
+      63,
+      1,
+      102
+    ],
+    "libavutil": [
+      61,
+      1,
+      102
+    ]
+  },
+  "first_row_by_reason": {},
+  "formats": {
+    "PCM_16/1ch/44100Hz": 2000
+  },
+  "libsndfile": "1.2.2",
+  "revision": "31ea534771aaf92c116698355e5cdc2ffda4bb6d",
+  "row_sha256": "f5936daa8562deabbe0a6f29859071413b695c2b6785ecc9222de5cd2b354519",
+  "rows": 2000,
+  "soundfile": "0.14.0",
+  "torchcodec": "1.0.0",
+  "unequal_details": [],
+  "unequal_rows": 0,
+  "waveform": {
+    "max_abs": 0.0,
+    "unequal": 0,
+    "values": 441000000
+  }
+}

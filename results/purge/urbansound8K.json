@@ -1,0 +1,1775 @@
+{
+  "n_folds": 110,
+  "folds_with_replacements": 13,
+  "sources_shared_after_purge": 0,
+  "means_0_to_9": {
+    "yamnet": 0.6880011804491079,
+    "vggish": 0.634661462984646
+  },
+  "seed42": {
+    "yamnet": 0.6747077600155152,
+    "vggish": 0.6298729360743147
+  },
+  "folds": [
+    {
+      "seed": 42,
+      "fold": 1,
+      "n": 873,
+      "removed": 0,
+      "yamnet": {
+        "correct": 646,
+        "supplied_correct": 646,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 582,
+        "supplied_correct": 582,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 591,
+        "supplied_correct": 591,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 553,
+        "supplied_correct": 553,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 522,
+        "supplied_correct": 522,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 595,
+        "supplied_correct": 595,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 686,
+        "supplied_correct": 686,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 623,
+        "supplied_correct": 623,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 689,
+        "supplied_correct": 689,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 604,
+        "supplied_correct": 604,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 519,
+        "supplied_correct": 519,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 477,
+        "supplied_correct": 477,
+        "warnings": 1
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 7,
+      "n": 838,
+      "removed": 0,
+      "yamnet": {
+        "correct": 512,
+        "supplied_correct": 512,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 482,
+        "supplied_correct": 482,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 577,
+        "supplied_correct": 577,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 468,
+        "supplied_correct": 468,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 9,
+      "n": 816,
+      "removed": 0,
+      "yamnet": {
+        "correct": 584,
+        "supplied_correct": 584,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 584,
+        "supplied_correct": 584,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 565,
+        "supplied_correct": 565,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 536,
+        "supplied_correct": 536,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 1,
+      "n": 873,
+      "removed": 0,
+      "yamnet": {
+        "correct": 571,
+        "supplied_correct": 571,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 567,
+        "supplied_correct": 567,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 621,
+        "supplied_correct": 621,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 566,
+        "supplied_correct": 566,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 587,
+        "supplied_correct": 587,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 529,
+        "supplied_correct": 529,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 705,
+        "supplied_correct": 705,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 695,
+        "supplied_correct": 695,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 666,
+        "supplied_correct": 666,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 557,
+        "supplied_correct": 557,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 535,
+        "supplied_correct": 535,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 487,
+        "supplied_correct": 487,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 7,
+      "n": 838,
+      "removed": 0,
+      "yamnet": {
+        "correct": 561,
+        "supplied_correct": 561,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 477,
+        "supplied_correct": 477,
+        "warnings": 1
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 553,
+        "supplied_correct": 553,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 517,
+        "supplied_correct": 517,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 9,
+      "n": 816,
+      "removed": 0,
+      "yamnet": {
+        "correct": 569,
+        "supplied_correct": 569,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 516,
+        "supplied_correct": 516,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 0,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 522,
+        "supplied_correct": 522,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 467,
+        "supplied_correct": 467,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 1,
+      "n": 873,
+      "removed": 1,
+      "yamnet": {
+        "correct": 662,
+        "supplied_correct": 602,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 624,
+        "supplied_correct": 621,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 601,
+        "supplied_correct": 601,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 565,
+        "supplied_correct": 565,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 604,
+        "supplied_correct": 604,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 580,
+        "supplied_correct": 580,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 717,
+        "supplied_correct": 717,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 629,
+        "supplied_correct": 629,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 694,
+        "supplied_correct": 694,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 590,
+        "supplied_correct": 590,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 539,
+        "supplied_correct": 539,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 531,
+        "supplied_correct": 531,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 7,
+      "n": 838,
+      "removed": 1,
+      "yamnet": {
+        "correct": 574,
+        "supplied_correct": 579,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 554,
+        "supplied_correct": 547,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 553,
+        "supplied_correct": 553,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 501,
+        "supplied_correct": 501,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 9,
+      "n": 816,
+      "removed": 2,
+      "yamnet": {
+        "correct": 579,
+        "supplied_correct": 595,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 529,
+        "supplied_correct": 528,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 1,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 616,
+        "supplied_correct": 616,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 502,
+        "supplied_correct": 502,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 1,
+      "n": 873,
+      "removed": 1,
+      "yamnet": {
+        "correct": 666,
+        "supplied_correct": 641,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 634,
+        "supplied_correct": 612,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 563,
+        "supplied_correct": 563,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 525,
+        "supplied_correct": 525,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 583,
+        "supplied_correct": 583,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 534,
+        "supplied_correct": 534,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 704,
+        "supplied_correct": 704,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 674,
+        "supplied_correct": 674,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 688,
+        "supplied_correct": 688,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 609,
+        "supplied_correct": 609,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 525,
+        "supplied_correct": 525,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 473,
+        "supplied_correct": 473,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 7,
+      "n": 838,
+      "removed": 0,
+      "yamnet": {
+        "correct": 575,
+        "supplied_correct": 575,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 488,
+        "supplied_correct": 488,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 529,
+        "supplied_correct": 529,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 492,
+        "supplied_correct": 492,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 9,
+      "n": 816,
+      "removed": 2,
+      "yamnet": {
+        "correct": 589,
+        "supplied_correct": 604,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 499,
+        "supplied_correct": 520,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 2,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 550,
+        "supplied_correct": 550,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 513,
+        "supplied_correct": 513,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 1,
+      "n": 873,
+      "removed": 0,
+      "yamnet": {
+        "correct": 677,
+        "supplied_correct": 677,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 608,
+        "supplied_correct": 608,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 566,
+        "supplied_correct": 566,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 538,
+        "supplied_correct": 538,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 557,
+        "supplied_correct": 557,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 560,
+        "supplied_correct": 560,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 722,
+        "supplied_correct": 722,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 585,
+        "supplied_correct": 585,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 716,
+        "supplied_correct": 716,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 648,
+        "supplied_correct": 648,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 493,
+        "supplied_correct": 493,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 469,
+        "supplied_correct": 469,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 7,
+      "n": 838,
+      "removed": 0,
+      "yamnet": {
+        "correct": 542,
+        "supplied_correct": 542,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 535,
+        "supplied_correct": 535,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 510,
+        "supplied_correct": 510,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 493,
+        "supplied_correct": 493,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 9,
+      "n": 816,
+      "removed": 0,
+      "yamnet": {
+        "correct": 587,
+        "supplied_correct": 587,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 553,
+        "supplied_correct": 553,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 3,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 601,
+        "supplied_correct": 601,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 502,
+        "supplied_correct": 502,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 1,
+      "n": 873,
+      "removed": 0,
+      "yamnet": {
+        "correct": 568,
+        "supplied_correct": 568,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 593,
+        "supplied_correct": 593,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 567,
+        "supplied_correct": 567,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 536,
+        "supplied_correct": 536,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 587,
+        "supplied_correct": 587,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 657,
+        "supplied_correct": 657,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 720,
+        "supplied_correct": 720,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 679,
+        "supplied_correct": 679,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 633,
+        "supplied_correct": 633,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 608,
+        "supplied_correct": 608,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 527,
+        "supplied_correct": 527,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 478,
+        "supplied_correct": 478,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 7,
+      "n": 838,
+      "removed": 1,
+      "yamnet": {
+        "correct": 596,
+        "supplied_correct": 595,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 513,
+        "supplied_correct": 518,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 564,
+        "supplied_correct": 564,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 468,
+        "supplied_correct": 468,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 9,
+      "n": 816,
+      "removed": 2,
+      "yamnet": {
+        "correct": 563,
+        "supplied_correct": 565,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 503,
+        "supplied_correct": 505,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 4,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 584,
+        "supplied_correct": 584,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 560,
+        "supplied_correct": 560,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 1,
+      "n": 873,
+      "removed": 0,
+      "yamnet": {
+        "correct": 549,
+        "supplied_correct": 549,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 554,
+        "supplied_correct": 554,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 2,
+      "n": 888,
+      "removed": 1,
+      "yamnet": {
+        "correct": 652,
+        "supplied_correct": 656,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 582,
+        "supplied_correct": 575,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 574,
+        "supplied_correct": 574,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 599,
+        "supplied_correct": 599,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 696,
+        "supplied_correct": 696,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 581,
+        "supplied_correct": 581,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 711,
+        "supplied_correct": 711,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 579,
+        "supplied_correct": 579,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 554,
+        "supplied_correct": 554,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 528,
+        "supplied_correct": 528,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 7,
+      "n": 838,
+      "removed": 0,
+      "yamnet": {
+        "correct": 598,
+        "supplied_correct": 598,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 513,
+        "supplied_correct": 513,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 551,
+        "supplied_correct": 551,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 464,
+        "supplied_correct": 464,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 9,
+      "n": 816,
+      "removed": 1,
+      "yamnet": {
+        "correct": 578,
+        "supplied_correct": 516,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 573,
+        "supplied_correct": 524,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 5,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 548,
+        "supplied_correct": 548,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 512,
+        "supplied_correct": 512,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 1,
+      "n": 873,
+      "removed": 0,
+      "yamnet": {
+        "correct": 660,
+        "supplied_correct": 660,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 612,
+        "supplied_correct": 612,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 608,
+        "supplied_correct": 608,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 569,
+        "supplied_correct": 569,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 600,
+        "supplied_correct": 600,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 557,
+        "supplied_correct": 557,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 688,
+        "supplied_correct": 688,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 622,
+        "supplied_correct": 622,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 687,
+        "supplied_correct": 687,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 594,
+        "supplied_correct": 594,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 557,
+        "supplied_correct": 557,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 512,
+        "supplied_correct": 512,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 7,
+      "n": 838,
+      "removed": 1,
+      "yamnet": {
+        "correct": 599,
+        "supplied_correct": 599,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 542,
+        "supplied_correct": 531,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 8,
+      "n": 806,
+      "removed": 1,
+      "yamnet": {
+        "correct": 623,
+        "supplied_correct": 621,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 522,
+        "supplied_correct": 519,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 9,
+      "n": 816,
+      "removed": 0,
+      "yamnet": {
+        "correct": 593,
+        "supplied_correct": 593,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 551,
+        "supplied_correct": 551,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 6,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 523,
+        "supplied_correct": 523,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 540,
+        "supplied_correct": 540,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 1,
+      "n": 873,
+      "removed": 0,
+      "yamnet": {
+        "correct": 568,
+        "supplied_correct": 568,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 604,
+        "supplied_correct": 604,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 597,
+        "supplied_correct": 597,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 586,
+        "supplied_correct": 586,
+        "warnings": 1
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 592,
+        "supplied_correct": 592,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 534,
+        "supplied_correct": 534,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 771,
+        "supplied_correct": 771,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 655,
+        "supplied_correct": 655,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 587,
+        "supplied_correct": 587,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 608,
+        "supplied_correct": 608,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 529,
+        "supplied_correct": 529,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 444,
+        "supplied_correct": 444,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 7,
+      "n": 838,
+      "removed": 0,
+      "yamnet": {
+        "correct": 570,
+        "supplied_correct": 570,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 539,
+        "supplied_correct": 539,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 605,
+        "supplied_correct": 605,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 521,
+        "supplied_correct": 521,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 9,
+      "n": 816,
+      "removed": 0,
+      "yamnet": {
+        "correct": 612,
+        "supplied_correct": 612,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 541,
+        "supplied_correct": 541,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 506,
+        "supplied_correct": 506,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 548,
+        "supplied_correct": 548,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 1,
+      "n": 873,
+      "removed": 1,
+      "yamnet": {
+        "correct": 586,
+        "supplied_correct": 578,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 626,
+        "supplied_correct": 608,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 603,
+        "supplied_correct": 603,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 568,
+        "supplied_correct": 568,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 572,
+        "supplied_correct": 572,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 565,
+        "supplied_correct": 565,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 742,
+        "supplied_correct": 742,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 691,
+        "supplied_correct": 691,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 662,
+        "supplied_correct": 662,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 587,
+        "supplied_correct": 587,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 527,
+        "supplied_correct": 527,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 508,
+        "supplied_correct": 508,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 7,
+      "n": 838,
+      "removed": 0,
+      "yamnet": {
+        "correct": 610,
+        "supplied_correct": 610,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 531,
+        "supplied_correct": 531,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 588,
+        "supplied_correct": 588,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 490,
+        "supplied_correct": 490,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 9,
+      "n": 816,
+      "removed": 0,
+      "yamnet": {
+        "correct": 620,
+        "supplied_correct": 620,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 557,
+        "supplied_correct": 557,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 8,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 528,
+        "supplied_correct": 528,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 518,
+        "supplied_correct": 518,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 1,
+      "n": 873,
+      "removed": 1,
+      "yamnet": {
+        "correct": 618,
+        "supplied_correct": 615,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 631,
+        "supplied_correct": 621,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 2,
+      "n": 888,
+      "removed": 0,
+      "yamnet": {
+        "correct": 590,
+        "supplied_correct": 590,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 512,
+        "supplied_correct": 512,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 3,
+      "n": 925,
+      "removed": 0,
+      "yamnet": {
+        "correct": 589,
+        "supplied_correct": 589,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 643,
+        "supplied_correct": 643,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 4,
+      "n": 990,
+      "removed": 0,
+      "yamnet": {
+        "correct": 712,
+        "supplied_correct": 712,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 627,
+        "supplied_correct": 627,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 5,
+      "n": 936,
+      "removed": 0,
+      "yamnet": {
+        "correct": 637,
+        "supplied_correct": 637,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 603,
+        "supplied_correct": 603,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 6,
+      "n": 823,
+      "removed": 0,
+      "yamnet": {
+        "correct": 545,
+        "supplied_correct": 545,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 481,
+        "supplied_correct": 481,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 7,
+      "n": 838,
+      "removed": 0,
+      "yamnet": {
+        "correct": 540,
+        "supplied_correct": 540,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 517,
+        "supplied_correct": 517,
+        "warnings": 1
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 8,
+      "n": 806,
+      "removed": 0,
+      "yamnet": {
+        "correct": 589,
+        "supplied_correct": 589,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 517,
+        "supplied_correct": 517,
+        "warnings": 0
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 9,
+      "n": 816,
+      "removed": 0,
+      "yamnet": {
+        "correct": 625,
+        "supplied_correct": 625,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 535,
+        "supplied_correct": 535,
+        "warnings": 1
+      }
+    },
+    {
+      "seed": 9,
+      "fold": 10,
+      "n": 837,
+      "removed": 0,
+      "yamnet": {
+        "correct": 649,
+        "supplied_correct": 649,
+        "warnings": 0
+      },
+      "vggish": {
+        "correct": 555,
+        "supplied_correct": 555,
+        "warnings": 0
+      }
+    }
+  ]
+}

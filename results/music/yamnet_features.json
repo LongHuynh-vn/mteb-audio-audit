@@ -1,0 +1,52 @@
+{
+  "row_sha256": "4cceec5ed6464f326572e9391a4104fbe057468333e3397db88c2c1fd222012f",
+  "sha256": "6aff5d83e4bf81c254bf4ec5b25e183435a4e9fec88b5ce40a1f28921809e535",
+  "shape": [
+    1000,
+    1024
+  ],
+  "shards": [
+    {
+      "checkpoint_sha256": "620b5feb079a97f7c884427f66cf9b281dca0725f46828eb019d01cacb7ae968",
+      "extractor_sha256": "eff02467d1f08d003743eee363ac2d63f23ee851d96a9b9d7ac4b677b9a3f3da",
+      "model": "yamnet",
+      "mteb_revision": "b3cba989d99f334fc076b3153e46172607e10535",
+      "revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
+      "row_sha256": "49ff53c0f8729d9fb69ec3c59bc6ac795270c251e8318e1032842e3223f38aaf",
+      "shape": [
+        334,
+        1024
+      ],
+      "shard": "train-00000-of-00003.parquet",
+      "shard_sha256": "12f1bd7c24e881481734ed6861539eb8e1b6e9548dff3c6ed04002ed616cd37e"
+    },
+    {
+      "checkpoint_sha256": "620b5feb079a97f7c884427f66cf9b281dca0725f46828eb019d01cacb7ae968",
+      "extractor_sha256": "eff02467d1f08d003743eee363ac2d63f23ee851d96a9b9d7ac4b677b9a3f3da",
+      "model": "yamnet",
+      "mteb_revision": "b3cba989d99f334fc076b3153e46172607e10535",
+      "revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
+      "row_sha256": "92b4f9b4925d67cc887e866fe9e3b9f5f026e3f23e9317a28a4ca73cc0d9ec34",
+      "shape": [
+        333,
+        1024
+      ],
+      "shard": "train-00001-of-00003.parquet",
+      "shard_sha256": "47a8c4d11f723dcddfb77c9b81479d37ba8be509a9291b906e2e9cabdd8c2ad4"
+    },
+    {
+      "checkpoint_sha256": "620b5feb079a97f7c884427f66cf9b281dca0725f46828eb019d01cacb7ae968",
+      "extractor_sha256": "eff02467d1f08d003743eee363ac2d63f23ee851d96a9b9d7ac4b677b9a3f3da",
+      "model": "yamnet",
+      "mteb_revision": "b3cba989d99f334fc076b3153e46172607e10535",
+      "revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
+      "row_sha256": "d80558422c30e7ab11b7a8efa4db2d6324a8cb4d12cabfa05a76cb3654d38c75",
+      "shape": [
+        333,
+        1024
+      ],
+      "shard": "train-00002-of-00003.parquet",
+      "shard_sha256": "b61360ae2d081cd0f6671d10eddbba9a66a8985b2434f7466dca824217e35612"
+    }
+  ]
+}

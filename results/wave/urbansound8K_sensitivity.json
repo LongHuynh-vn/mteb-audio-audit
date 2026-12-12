@@ -1,0 +1,28 @@
+{
+  "candidate_pairs": 4964,
+  "max_changes": 383997,
+  "minimum_changes": 1,
+  "nonconstant_pairs": 4958,
+  "nonconstant_runs": 10358,
+  "runs_with_few_changes": {
+    "1": 83,
+    "2": 2,
+    "3": 1
+  },
+  "same_source_pairs": 4946,
+  "stock_all": {
+    "pairs": 86,
+    "test_rows": 86,
+    "test_sources": 54
+  },
+  "stock_same_source": {
+    "pairs": 86,
+    "test_rows": 86,
+    "test_sources": 54
+  },
+  "stock_same_source_and_label": {
+    "pairs": 84,
+    "test_rows": 84,
+    "test_sources": 54
+  }
+}

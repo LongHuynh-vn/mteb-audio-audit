@@ -1,0 +1,469 @@
+{
+  "dataset": "mteb/urbansound8K",
+  "revision": "5b3867ddd7583a24871acdf6eb5494696ddd4cbc",
+  "rows": 8732,
+  "sources": 1297,
+  "sources_in_multiple_supplied_folds": [
+    77751,
+    106905,
+    132016,
+    176638,
+    180937
+  ],
+  "row_sha256": "766cd43d15550014a4e2a9742746019e768ea39f6219abfae35f3ba6cbcfec6b",
+  "metadata_sha256": "b50faf60d15a4d617505abd53e608610ba39607957826d1b379faae6bed469f7",
+  "supplied_fold_sizes": [
+    873,
+    888,
+    925,
+    990,
+    936,
+    823,
+    838,
+    806,
+    816,
+    837
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "protocol": "stock",
+      "source": 1184,
+      "source_and_label": 1153,
+      "pairs": 1371,
+      "nominal_overlap": 338
+    },
+    {
+      "seed": 42,
+      "protocol": "reset5",
+      "source": 1126,
+      "source_and_label": 1095,
+      "pairs": 1264,
+      "nominal_overlap": 346
+    },
+    {
+      "seed": 42,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 42,
+      "protocol": "supplied",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 42,
+      "protocol": "reset10",
+      "source": 1173,
+      "source_and_label": 1136,
+      "pairs": 1473,
+      "nominal_overlap": 382
+    },
+    {
+      "seed": 0,
+      "protocol": "stock",
+      "source": 1093,
+      "source_and_label": 1084,
+      "pairs": 1325,
+      "nominal_overlap": 300
+    },
+    {
+      "seed": 0,
+      "protocol": "reset5",
+      "source": 1145,
+      "source_and_label": 1128,
+      "pairs": 1375,
+      "nominal_overlap": 288
+    },
+    {
+      "seed": 0,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 0,
+      "protocol": "supplied",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 0,
+      "protocol": "reset10",
+      "source": 1121,
+      "source_and_label": 1118,
+      "pairs": 1435,
+      "nominal_overlap": 295
+    },
+    {
+      "seed": 1,
+      "protocol": "stock",
+      "source": 1088,
+      "source_and_label": 1071,
+      "pairs": 1252,
+      "nominal_overlap": 328
+    },
+    {
+      "seed": 1,
+      "protocol": "reset5",
+      "source": 1169,
+      "source_and_label": 1163,
+      "pairs": 1415,
+      "nominal_overlap": 315
+    },
+    {
+      "seed": 1,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 1,
+      "protocol": "supplied",
+      "source": 110,
+      "source_and_label": 0,
+      "pairs": 126,
+      "nominal_overlap": 17
+    },
+    {
+      "seed": 1,
+      "protocol": "reset10",
+      "source": 1027,
+      "source_and_label": 1025,
+      "pairs": 1299,
+      "nominal_overlap": 298
+    },
+    {
+      "seed": 2,
+      "protocol": "stock",
+      "source": 1115,
+      "source_and_label": 1111,
+      "pairs": 1352,
+      "nominal_overlap": 316
+    },
+    {
+      "seed": 2,
+      "protocol": "reset5",
+      "source": 982,
+      "source_and_label": 978,
+      "pairs": 1122,
+      "nominal_overlap": 298
+    },
+    {
+      "seed": 2,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 2,
+      "protocol": "supplied",
+      "source": 95,
+      "source_and_label": 0,
+      "pairs": 111,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 2,
+      "protocol": "reset10",
+      "source": 1128,
+      "source_and_label": 1112,
+      "pairs": 1229,
+      "nominal_overlap": 340
+    },
+    {
+      "seed": 3,
+      "protocol": "stock",
+      "source": 1133,
+      "source_and_label": 1121,
+      "pairs": 1405,
+      "nominal_overlap": 330
+    },
+    {
+      "seed": 3,
+      "protocol": "reset5",
+      "source": 1141,
+      "source_and_label": 1122,
+      "pairs": 1425,
+      "nominal_overlap": 362
+    },
+    {
+      "seed": 3,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 3,
+      "protocol": "supplied",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 3,
+      "protocol": "reset10",
+      "source": 1242,
+      "source_and_label": 1229,
+      "pairs": 1333,
+      "nominal_overlap": 328
+    },
+    {
+      "seed": 4,
+      "protocol": "stock",
+      "source": 1176,
+      "source_and_label": 1164,
+      "pairs": 1306,
+      "nominal_overlap": 355
+    },
+    {
+      "seed": 4,
+      "protocol": "reset5",
+      "source": 1033,
+      "source_and_label": 1009,
+      "pairs": 1149,
+      "nominal_overlap": 341
+    },
+    {
+      "seed": 4,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 4,
+      "protocol": "supplied",
+      "source": 31,
+      "source_and_label": 0,
+      "pairs": 47,
+      "nominal_overlap": 5
+    },
+    {
+      "seed": 4,
+      "protocol": "reset10",
+      "source": 1189,
+      "source_and_label": 1180,
+      "pairs": 1471,
+      "nominal_overlap": 346
+    },
+    {
+      "seed": 5,
+      "protocol": "stock",
+      "source": 1075,
+      "source_and_label": 1070,
+      "pairs": 1226,
+      "nominal_overlap": 329
+    },
+    {
+      "seed": 5,
+      "protocol": "reset5",
+      "source": 1143,
+      "source_and_label": 1127,
+      "pairs": 1285,
+      "nominal_overlap": 349
+    },
+    {
+      "seed": 5,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 5,
+      "protocol": "supplied",
+      "source": 31,
+      "source_and_label": 0,
+      "pairs": 31,
+      "nominal_overlap": 5
+    },
+    {
+      "seed": 5,
+      "protocol": "reset10",
+      "source": 1279,
+      "source_and_label": 1264,
+      "pairs": 1412,
+      "nominal_overlap": 343
+    },
+    {
+      "seed": 6,
+      "protocol": "stock",
+      "source": 1105,
+      "source_and_label": 1093,
+      "pairs": 1300,
+      "nominal_overlap": 318
+    },
+    {
+      "seed": 6,
+      "protocol": "reset5",
+      "source": 1100,
+      "source_and_label": 1061,
+      "pairs": 1283,
+      "nominal_overlap": 306
+    },
+    {
+      "seed": 6,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 6,
+      "protocol": "supplied",
+      "source": 18,
+      "source_and_label": 0,
+      "pairs": 18,
+      "nominal_overlap": 1
+    },
+    {
+      "seed": 6,
+      "protocol": "reset10",
+      "source": 1126,
+      "source_and_label": 1110,
+      "pairs": 1342,
+      "nominal_overlap": 337
+    },
+    {
+      "seed": 7,
+      "protocol": "stock",
+      "source": 1114,
+      "source_and_label": 1110,
+      "pairs": 1275,
+      "nominal_overlap": 326
+    },
+    {
+      "seed": 7,
+      "protocol": "reset5",
+      "source": 1088,
+      "source_and_label": 1082,
+      "pairs": 1186,
+      "nominal_overlap": 347
+    },
+    {
+      "seed": 7,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 7,
+      "protocol": "supplied",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 7,
+      "protocol": "reset10",
+      "source": 1107,
+      "source_and_label": 1082,
+      "pairs": 1229,
+      "nominal_overlap": 341
+    },
+    {
+      "seed": 8,
+      "protocol": "stock",
+      "source": 1150,
+      "source_and_label": 1130,
+      "pairs": 1342,
+      "nominal_overlap": 330
+    },
+    {
+      "seed": 8,
+      "protocol": "reset5",
+      "source": 1065,
+      "source_and_label": 1064,
+      "pairs": 1243,
+      "nominal_overlap": 354
+    },
+    {
+      "seed": 8,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 8,
+      "protocol": "supplied",
+      "source": 6,
+      "source_and_label": 0,
+      "pairs": 6,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 8,
+      "protocol": "reset10",
+      "source": 1161,
+      "source_and_label": 1149,
+      "pairs": 1434,
+      "nominal_overlap": 337
+    },
+    {
+      "seed": 9,
+      "protocol": "stock",
+      "source": 1167,
+      "source_and_label": 1161,
+      "pairs": 1455,
+      "nominal_overlap": 336
+    },
+    {
+      "seed": 9,
+      "protocol": "reset5",
+      "source": 1218,
+      "source_and_label": 1217,
+      "pairs": 1368,
+      "nominal_overlap": 356
+    },
+    {
+      "seed": 9,
+      "protocol": "group5",
+      "source": 0,
+      "source_and_label": 0,
+      "pairs": 0,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 9,
+      "protocol": "supplied",
+      "source": 79,
+      "source_and_label": 0,
+      "pairs": 79,
+      "nominal_overlap": 0
+    },
+    {
+      "seed": 9,
+      "protocol": "reset10",
+      "source": 1111,
+      "source_and_label": 1096,
+      "pairs": 1306,
+      "nominal_overlap": 311
+    }
+  ]
+}

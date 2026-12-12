@@ -1,0 +1,915 @@
+{
+  "SIBFLEURS": {
+    "dataset": {
+      "path": "mteb/sib-fleurs-multilingual-mini",
+      "revision": "186b61175fbd77059f769b6bf1110d449a2ff311"
+    },
+    "subset": "urd_Arab",
+    "raw_split": "train",
+    "raw_rows": 112,
+    "rows": 112,
+    "published_unique": 111,
+    "unique_waveforms": 111,
+    "confirmed_pairs": [
+      {
+        "raw_rows": [
+          90,
+          97
+        ],
+        "rows": [
+          90,
+          97
+        ],
+        "labels": [
+          5,
+          6
+        ],
+        "same_label": false,
+        "identical_file_bytes": true,
+        "identical_samples": true,
+        "frames": 180480,
+        "channels": 1,
+        "sample_rate": 16000,
+        "formats": [
+          "PCM_16",
+          "PCM_16"
+        ],
+        "nonconstant": true
+      }
+    ],
+    "selected": {
+      "42": {
+        "test_rows": 1,
+        "pairs": [
+          {
+            "fold": 2,
+            "test": 90,
+            "support": 97,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "2deff6f4f8dec2d8815a2bee636577329eccd432bf5121ecc4cb8dd9267cce50"
+      },
+      "0": {
+        "test_rows": 1,
+        "pairs": [
+          {
+            "fold": 1,
+            "test": 90,
+            "support": 97,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "2735c7d8956a52e2040196da80bdda4f20137bb54ed60143b2c009468ec1807c"
+      },
+      "1": {
+        "test_rows": 1,
+        "pairs": [
+          {
+            "fold": 3,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "e725f9fd3276a7b4bebd049de19a6922d2b093385c0b787884de768ca61af228"
+      },
+      "2": {
+        "test_rows": 2,
+        "pairs": [
+          {
+            "fold": 2,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          },
+          {
+            "fold": 5,
+            "test": 90,
+            "support": 97,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "306a7766b2cea1ffd58a83962b2aca5bc4375f963144aacab2d6844aed62b6b2"
+      },
+      "3": {
+        "test_rows": 1,
+        "pairs": [
+          {
+            "fold": 4,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "cda3f1e9185239bb5a7c215a5c2971d2b436e59aebf2371088b56e26dee03d34"
+      },
+      "4": {
+        "test_rows": 2,
+        "pairs": [
+          {
+            "fold": 1,
+            "test": 90,
+            "support": 97,
+            "same_label": false
+          },
+          {
+            "fold": 2,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "c6d2be9ec249006ef7184b113feb1b1a5bd6c4565b9927d706d400941f1bf5b1"
+      },
+      "5": {
+        "test_rows": 2,
+        "pairs": [
+          {
+            "fold": 1,
+            "test": 90,
+            "support": 97,
+            "same_label": false
+          },
+          {
+            "fold": 2,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "0a0e9d0fcd42fc4e442f5cc4497fd18665cfd642f5b28f1c4580e9efadb62f47"
+      },
+      "6": {
+        "test_rows": 1,
+        "pairs": [
+          {
+            "fold": 5,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "0a02469205ad02e5470f68cc136ea139d357b5d54fd835f986e10f994786cc0a"
+      },
+      "7": {
+        "test_rows": 2,
+        "pairs": [
+          {
+            "fold": 3,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          },
+          {
+            "fold": 5,
+            "test": 90,
+            "support": 97,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "c9881714a38b9b54eef7da551e71f4fae4274c772507672639e818d896091479"
+      },
+      "8": {
+        "test_rows": 2,
+        "pairs": [
+          {
+            "fold": 3,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          },
+          {
+            "fold": 5,
+            "test": 90,
+            "support": 97,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "69c98d56de6e1f2bbd42b1f3680c5dc747459791d5ab749cd1d676ad81a55935"
+      },
+      "9": {
+        "test_rows": 2,
+        "pairs": [
+          {
+            "fold": 1,
+            "test": 97,
+            "support": 90,
+            "same_label": false
+          },
+          {
+            "fold": 2,
+            "test": 90,
+            "support": 97,
+            "same_label": false
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "split_sha256": "91158a9db426dd831a87121eb4d5f848f58167bae1c044d3dc63d05186574692"
+      }
+    }
+  },
+  "BeijingOpera": {
+    "dataset": {
+      "path": "mteb/beijing-opera",
+      "revision": "fed432f5ad94bc8d76c96d0ba05a38e805254281"
+    },
+    "subset": "default",
+    "raw_split": "train",
+    "raw_rows": 236,
+    "rows": 236,
+    "published_unique": 235,
+    "unique_waveforms": 235,
+    "confirmed_pairs": [
+      {
+        "raw_rows": [
+          88,
+          89
+        ],
+        "rows": [
+          88,
+          89
+        ],
+        "labels": [
+          1,
+          1
+        ],
+        "same_label": true,
+        "identical_file_bytes": false,
+        "identical_samples": true,
+        "frames": 95744,
+        "channels": 1,
+        "sample_rate": 44100,
+        "formats": [
+          "FLOAT",
+          "FLOAT"
+        ],
+        "nonconstant": true
+      }
+    ],
+    "selected": {
+      "42": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "7247f41d5e94841a2b97fc4beeccb2e42f04578424ae8f58aef67ae5a233e890"
+      },
+      "0": {
+        "test_rows": 1,
+        "pairs": [
+          {
+            "fold": 1,
+            "test": 89,
+            "support": 88,
+            "same_label": true
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "8a5fedc641e23e97e983784ad05a7d8cc1091e0e561babed76fe193e0873fb91"
+      },
+      "1": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "0328abb7d37afbe98242e48c4025a921e85d937214aaefe251aff40e71c3100a"
+      },
+      "2": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "f7d4f30ce2f11830968131399cc768bc893f532d4a7656e05201dd0c5117fc02"
+      },
+      "3": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "37de633a03335ebde1c1aea7e8b4063441a8f09e6a698ce4ad6a81131a483141"
+      },
+      "4": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "9b7c3af3df0b674072e89e51c2c36ec5bbb78b2382c451ead215ed231e25ccc5"
+      },
+      "5": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "c3b4c7d2ab8ae7d4e130858a6326ac340df3e582735e5b14bcdbff7ce24177dd"
+      },
+      "6": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "efa1ab40a7967bd5511a4d9428fd21b0849579c261d1b6ccd1a93cc89721a645"
+      },
+      "7": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "d38a5bdff39e973f9fc9feafe36c6d70ac73e2a0eeeefed469b7e1714eb3d957"
+      },
+      "8": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "895ce71534fd5df6c6e3d31e2746f1e2a97762a139eced2c0bb8d0150d289ea1"
+      },
+      "9": {
+        "test_rows": 1,
+        "pairs": [
+          {
+            "fold": 3,
+            "test": 89,
+            "support": 88,
+            "same_label": true
+          }
+        ],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "8601c211417ebb5a2760a961ba131e927da299f868e751b4c34beced6039a905"
+      }
+    }
+  },
+  "CREMA_D": {
+    "dataset": {
+      "path": "mteb/crema-d",
+      "revision": "a9d0821955c418752248b8310438854e56a1cf34"
+    },
+    "subset": "default",
+    "raw_split": "train",
+    "raw_rows": 7442,
+    "rows": 7442,
+    "published_unique": 7439,
+    "unique_waveforms": 7439,
+    "confirmed_pairs": [
+      {
+        "raw_rows": [
+          230,
+          2772
+        ],
+        "rows": [
+          230,
+          2772
+        ],
+        "labels": [
+          0,
+          2
+        ],
+        "same_label": false,
+        "identical_file_bytes": true,
+        "identical_samples": true,
+        "frames": 31498,
+        "channels": 1,
+        "sample_rate": 16000,
+        "formats": [
+          "PCM_16",
+          "PCM_16"
+        ],
+        "nonconstant": true
+      },
+      {
+        "raw_rows": [
+          1450,
+          6350
+        ],
+        "rows": [
+          1450,
+          6350
+        ],
+        "labels": [
+          1,
+          5
+        ],
+        "same_label": false,
+        "identical_file_bytes": true,
+        "identical_samples": true,
+        "frames": 35769,
+        "channels": 1,
+        "sample_rate": 16000,
+        "formats": [
+          "PCM_16",
+          "PCM_16"
+        ],
+        "nonconstant": true
+      },
+      {
+        "raw_rows": [
+          3894,
+          5152
+        ],
+        "rows": [
+          3894,
+          5152
+        ],
+        "labels": [
+          3,
+          4
+        ],
+        "same_label": false,
+        "identical_file_bytes": true,
+        "identical_samples": true,
+        "frames": 39506,
+        "channels": 1,
+        "sample_rate": 16000,
+        "formats": [
+          "PCM_16",
+          "PCM_16"
+        ],
+        "nonconstant": true
+      }
+    ],
+    "selected": {
+      "42": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "d0b8a4d0a430179829be3cf644439ccad63117e762310d18b2a3c2697db3b1ae"
+      },
+      "0": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "eba65f50730439abc4df6c22990051d55547d30ea44763acf3abac89729efacb"
+      },
+      "1": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "906e5f68efedae335ee58973ba5d5b01a130aa948be7c5961d231659914a3360"
+      },
+      "2": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "32441de10e7b24e582fd89d277237b3810b92d3a7c99dd3340c3d30abfce4179"
+      },
+      "3": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "633e003b42bbab638e72f92b8d002804cc34d203eeac89e07efdb59643796054"
+      },
+      "4": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "b1ececbbb4ec9159de2e4babc86cefd9eb3545fb4c4272cdffef7b5b47dae4d7"
+      },
+      "5": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "18dbc7f3484de67797857d0e8e241f6ed2bc7cbf581f8f25209747d9b2b15e95"
+      },
+      "6": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "df56f01483799cdfea56ab881bfc81e7fef20394788e505c2355da519d816451"
+      },
+      "7": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "7dce335b54cefd47eb74c225d4d2fb81cfbe2cae49b066dd6caca3f30fb335e8"
+      },
+      "8": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "2ee363905f5b2b5ac9b7ddcde4e59eea8749d1ef79fdce6b0e54c6b7dc5aeecc"
+      },
+      "9": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "split_sha256": "51ba3e6c46a6e38515f2b0837919435099c688a2585321b81c75f1313ac64035"
+      }
+    }
+  },
+  "VoxCelebSA": {
+    "dataset": {
+      "path": "mteb/voxceleb-sentiment",
+      "revision": "17fb326752c26b58491de360f0a6a152c9bfe19d"
+    },
+    "subset": "default",
+    "raw_split": "test",
+    "raw_rows": 3553,
+    "rows": 3449,
+    "published_unique": 3448,
+    "unique_waveforms": 3448,
+    "confirmed_pairs": [
+      {
+        "raw_rows": [
+          1923,
+          1961
+        ],
+        "rows": [
+          1853,
+          1890
+        ],
+        "labels": [
+          "Neutral",
+          "Neutral"
+        ],
+        "same_label": true,
+        "identical_file_bytes": true,
+        "identical_samples": true,
+        "frames": 246401,
+        "channels": 1,
+        "sample_rate": 16000,
+        "formats": [
+          "PCM_16",
+          "PCM_16"
+        ],
+        "nonconstant": true
+      }
+    ],
+    "selected": {
+      "42": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "d7db422b201e2d2ab10b04e497adc0a2df5e4c9d6180271b6bbcb4017d3213cf"
+      },
+      "0": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "0249d66326b57f3d67f95169b1d6f965b44e870521c147e68a82b9deef7af6b1"
+      },
+      "1": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "07d9138ef8607e97c75269456962045f4349fb15feae8228aa44f8f7d9f0d76f"
+      },
+      "2": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "ac6ce5ba3b22f902f1d46f84c103fed22638ddb4b3ad0a3af7a867b281bbd8d6"
+      },
+      "3": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "b3da5fadcc8c88dfe6fdfbb78df1b0d38e2e849b2f8cd91d2038f0591d2cb621"
+      },
+      "4": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "730ee40be3742743f06b9880dfb2270ea83ad4551873484dde28a613376dac85"
+      },
+      "5": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "0b63f6e6f6f8ffe7fcef578a6db9ee8f833cf137cd1e1b7abd77dfe0b4e27cbc"
+      },
+      "6": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "f5878b874542274c242905a826226a0aa0a6ca069df0c9ad055b340b3ab40554"
+      },
+      "7": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "5f2b3c4eb83f936920d98a52d50ce77ef1da5ec8c1860aa0eba27743db72a754"
+      },
+      "8": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "56f470063e0fa6d73b2757107a94028e9ce5083ceb29d443204a6d16c4d84513"
+      },
+      "9": {
+        "test_rows": 0,
+        "pairs": [],
+        "verified_folds": 5,
+        "support_sizes": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "split_sha256": "e284c8ada4e7c4321442e5b33b12ecde70d3bf8bd911930be966fa2b772856a8"
+      }
+    }
+  }
+}

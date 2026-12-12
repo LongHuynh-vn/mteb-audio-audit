@@ -1,0 +1,144 @@
+{
+  "comparable_rows": 8732,
+  "dataset": "mteb/urbansound8K",
+  "datasets": "5.2.0",
+  "dtypes_soundfile_datasets": {
+    "float32/float32": 8732
+  },
+  "excluded_rows_by_reason": {},
+  "ffmpeg": {
+    "ffmpeg_version": "9.0.2",
+    "libavcodec": [
+      63,
+      1,
+      102
+    ],
+    "libavfilter": [
+      12,
+      1,
+      102
+    ],
+    "libavformat": [
+      63,
+      1,
+      102
+    ],
+    "libavutil": [
+      61,
+      1,
+      102
+    ]
+  },
+  "first_row_by_reason": {
+    "unequal": 6246
+  },
+  "formats": {
+    "FLOAT/1ch/44100Hz": 4,
+    "FLOAT/2ch/192000Hz": 17,
+    "FLOAT/2ch/44100Hz": 106,
+    "FLOAT/2ch/48000Hz": 42,
+    "IMA_ADPCM/1ch/22050Hz": 1,
+    "MS_ADPCM/1ch/11024Hz": 7,
+    "MS_ADPCM/1ch/44100Hz": 1,
+    "PCM_16/1ch/11025Hz": 11,
+    "PCM_16/1ch/16000Hz": 33,
+    "PCM_16/1ch/22050Hz": 10,
+    "PCM_16/1ch/32000Hz": 4,
+    "PCM_16/1ch/44100Hz": 328,
+    "PCM_16/1ch/48000Hz": 94,
+    "PCM_16/2ch/11025Hz": 19,
+    "PCM_16/2ch/22050Hz": 11,
+    "PCM_16/2ch/24000Hz": 82,
+    "PCM_16/2ch/44100Hz": 4183,
+    "PCM_16/2ch/48000Hz": 906,
+    "PCM_16/2ch/8000Hz": 12,
+    "PCM_16/2ch/96000Hz": 65,
+    "PCM_24/1ch/44100Hz": 64,
+    "PCM_24/1ch/48000Hz": 118,
+    "PCM_24/1ch/96000Hz": 33,
+    "PCM_24/2ch/44100Hz": 684,
+    "PCM_24/2ch/48000Hz": 1342,
+    "PCM_24/2ch/96000Hz": 512,
+    "PCM_U8/1ch/11025Hz": 9,
+    "PCM_U8/1ch/22050Hz": 22,
+    "PCM_U8/2ch/16000Hz": 12
+  },
+  "libsndfile": "1.2.2",
+  "revision": "5b3867ddd7583a24871acdf6eb5494696ddd4cbc",
+  "row_sha256": "766cd43d15550014a4e2a9742746019e768ea39f6219abfae35f3ba6cbcfec6b",
+  "rows": 8732,
+  "soundfile": "0.14.0",
+  "torchcodec": "1.0.0",
+  "unequal_details": [
+    {
+      "file": "36429-2-0-13.wav",
+      "max_abs": 0.006011962890625,
+      "row": 6246,
+      "subtype": "MS_ADPCM",
+      "unequal": 20388,
+      "values": 44500
+    },
+    {
+      "file": "36429-2-0-14.wav",
+      "max_abs": 0.005523681640625,
+      "row": 6247,
+      "subtype": "MS_ADPCM",
+      "unequal": 16295,
+      "values": 44500
+    },
+    {
+      "file": "36429-2-0-15.wav",
+      "max_abs": 0.005706787109375,
+      "row": 6248,
+      "subtype": "MS_ADPCM",
+      "unequal": 16421,
+      "values": 44500
+    },
+    {
+      "file": "36429-2-0-18.wav",
+      "max_abs": 0.006256103515625,
+      "row": 6249,
+      "subtype": "MS_ADPCM",
+      "unequal": 20302,
+      "values": 44500
+    },
+    {
+      "file": "36429-2-0-23.wav",
+      "max_abs": 0.006103515625,
+      "row": 6250,
+      "subtype": "MS_ADPCM",
+      "unequal": 18413,
+      "values": 44500
+    },
+    {
+      "file": "36429-2-0-6.wav",
+      "max_abs": 0.005615234375,
+      "row": 6251,
+      "subtype": "MS_ADPCM",
+      "unequal": 31415,
+      "values": 44500
+    },
+    {
+      "file": "36429-2-0-7.wav",
+      "max_abs": 0.006072998046875,
+      "row": 6252,
+      "subtype": "MS_ADPCM",
+      "unequal": 28522,
+      "values": 44500
+    },
+    {
+      "file": "88466-7-0-0.wav",
+      "max_abs": 0.000457763671875,
+      "row": 8338,
+      "subtype": "MS_ADPCM",
+      "unequal": 59046,
+      "values": 73296
+    }
+  ],
+  "unequal_rows": 8,
+  "waveform": {
+    "max_abs": 0.006256103515625,
+    "unequal": 210802,
+    "values": 1518176252
+  }
+}

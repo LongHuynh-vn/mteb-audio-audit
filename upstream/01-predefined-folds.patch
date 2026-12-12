@@ -1,0 +1,234 @@
+diff --git a/mteb/abstasks/classification.py b/mteb/abstasks/classification.py
+index d6b7d0b..65e5477 100644
+--- a/mteb/abstasks/classification.py
++++ b/mteb/abstasks/classification.py
+@@ -12,7 +12,7 @@ from sklearn.metrics import (
+     average_precision_score,
+     precision_recall_fscore_support,
+ )
+-from sklearn.model_selection import KFold
++from sklearn.model_selection import KFold, PredefinedSplit
+ 
+ from mteb._content_hashes import compute_modality_hashes
+ from mteb._create_dataloaders import create_dataloader
+@@ -103,6 +103,8 @@ class AbsTaskClassification(AbsTask):
+         abstask_prompt: Prompt to use for the task for instruction model if not prompt is provided in TaskMetadata.prompt.
+         is_cross_validation: Is task cross validation
+         n_splits: Number of splits for cross-validation
++        fold_column_name: Optional cross-validation column with integer fold IDs from 1 to
++            `n_splits`. Each fold is held out once, in order. Defaults to shuffled KFold.
+     """
+ 
+     evaluator: type[SklearnEvaluator] = SklearnEvaluator
+@@ -118,6 +120,7 @@ class AbsTaskClassification(AbsTask):
+     abstask_prompt = "Classify user passages."
+     is_cross_validation: bool = False
+     n_splits = 5
++    fold_column_name: str | None = None
+ 
+     def _get_content_columns(self) -> dict[str, Modalities]:
+         # a multimodal task names each of its input columns after the modality it holds
+@@ -176,13 +179,14 @@ class AbsTaskClassification(AbsTask):
+                 ds = self.dataset[hf_subset]
+ 
+             if isinstance(ds, Dataset | DatasetDict):
+-                # Keep label and input columns
+                 input_cols = (
+                     [self.input_column_name]
+                     if isinstance(self.input_column_name, str)
+                     else list(self.input_column_name)
+                 )
+                 columns_to_keep = set(input_cols) | {self.label_column_name}
++                if self.is_cross_validation and self.fold_column_name is not None:
++                    columns_to_keep.add(self.fold_column_name)
+ 
+                 if isinstance(ds, DatasetDict):
+                     available = set(next(iter(ds.values())).column_names)
+@@ -332,6 +336,23 @@ class AbsTaskClassification(AbsTask):
+ 
+         return self._calculate_avg_scores(scores)
+ 
++    def _get_cross_validation_splitter(self, ds: Dataset) -> KFold | PredefinedSplit:
++        if self.fold_column_name is None:
++            return KFold(n_splits=self.n_splits, shuffle=True, random_state=self.seed)
++
++        folds = np.asarray(fast_column_to_list(ds, self.fold_column_name))
++        if (
++            self.n_splits < 2
++            or folds.ndim != 1
++            or not np.issubdtype(folds.dtype, np.integer)
++            or not np.array_equal(np.unique(folds), np.arange(1, self.n_splits + 1))
++        ):
++            raise ValueError(
++                f"Column {self.fold_column_name!r} must contain integer fold IDs "
++                f"from 1 to {self.n_splits}, with at least two folds."
++            )
++        return PredefinedSplit(test_fold=folds)
++
+     def _evaluate_subset_cross_validation(
+         self,
+         model: EncoderProtocol,
+@@ -355,16 +376,17 @@ class AbsTaskClassification(AbsTask):
+         )
+ 
+         ds = data_split[self.train_split]
+-        num_samples = len(ds)
++        cross_validation_splitter = self._get_cross_validation_splitter(ds)
++        encoder_inputs = ds
++        if self.fold_column_name is not None:
++            ds = ds.remove_columns(self.fold_column_name)
++            encoder_inputs = ds.remove_columns(self.label_column_name)
+ 
+         scores = []
+         idxs = None
+-        cross_validation_splitter = KFold(
+-            n_splits=self.n_splits, shuffle=True, random_state=self.seed
+-        )
+         all_predictions = []
+         dataloader_train = create_dataloader(
+-            ds,
++            encoder_inputs,
+             task_metadata=self.metadata,
+             input_column=self.input_column_name,
+             num_proc=num_proc,
+@@ -391,10 +413,14 @@ class AbsTaskClassification(AbsTask):
+             log_message="Running cross-validation - Evaluating classifiers...",
+         ):
+             for i, (train_idx, val_idx) in enumerate(
+-                cross_validation_splitter.split(range(num_samples))
++                cross_validation_splitter.split(range(len(ds)))
+             ):
+                 train_split = ds.select(train_idx)
+                 eval_split = ds.select(val_idx)
++                # Only shuffled KFold reuses the previous permutation for reproducibility.
++                # Predefined training pools can shrink or grow between folds.
++                if self.fold_column_name is not None:
++                    idxs = None
+                 train_dataset, idxs, selected_idx = self._undersample_data(
+                     train_split, i, idxs
+                 )
+@@ -652,11 +678,13 @@ class AbsTaskClassification(AbsTask):
+         num_proc: int | None = None,
+         **kwargs: Any,
+     ) -> None:
+-        input_cols = (
++        input_cols: list[str] = (
+             [self.input_column_name]
+             if isinstance(self.input_column_name, str)
+             else list(self.input_column_name)
+         )
++        if self.is_cross_validation and self.fold_column_name is not None:
++            input_cols.append(self.fold_column_name)
+         self._upload_dataset_to_hub(
+             repo_name,
+             input_cols + [self.label_column_name],
+diff --git a/tests/test_abstasks/test_undersampling.py b/tests/test_abstasks/test_undersampling.py
+index 6233bd2..21d1cf0 100644
+--- a/tests/test_abstasks/test_undersampling.py
++++ b/tests/test_abstasks/test_undersampling.py
+@@ -3,6 +3,7 @@ from __future__ import annotations
+ from typing import TYPE_CHECKING, Any
+ 
+ import pytest
++from datasets import DatasetDict
+ 
+ import mteb
+ from mteb.mocks.mock_tasks import (
+@@ -20,14 +21,14 @@ if TYPE_CHECKING:
+ 
+ 
+ class _TrainSplitRecorder:
+-    """Patches `task._run_experiment` to record the train row indices used by every experiment.
++    """Record the train and evaluation row indices used by every experiment.
+ 
+-    Relies on the mock tasks' `text` column being `"train {i}"`, to recover which original
+-    row each experiment picked. Attach it before running `task`, then read `.indices` after.
++    The mock tasks end each text with its original row index.
+     """
+ 
+     def __init__(self, task: AbsTask) -> None:
+         self.indices: list[tuple[int, ...]] = []
++        self.eval_indices: list[tuple[int, ...]] = []
+         self._original = task._run_experiment
+         task._run_experiment = self._run_experiment
+ 
+@@ -43,6 +44,9 @@ class _TrainSplitRecorder:
+         self.indices.append(
+             tuple(int(text.rsplit(" ", 1)[-1]) for text in train_split["text"])
+         )
++        self.eval_indices.append(
++            tuple(int(text.rsplit(" ", 1)[-1]) for text in eval_split["text"])
++        )
+         return self._original(
+             train_split,
+             eval_split,
+@@ -115,6 +119,69 @@ def test_classification_undersamples_every_label_equally():
+         assert labels.count(1) == task.samples_per_label
+ 
+ 
++def _cross_validation_task(folds):
++    task = MockLargeClassificationTask(seed=77)
++    task.is_cross_validation = True
++    task.n_splits = 4
++    task.load_data()
++    rows = task.dataset["train"].select(range(len(folds)))
++    task.dataset = DatasetDict(train=rows.add_column("fold", folds))
++    return task
++
++
++@pytest.mark.parametrize(
++    ("fold_column", "expected_splits"),
++    [
++        pytest.param(
++            None,
++            [
++                ((3, 9, 4, 15, 12, 18), (1, 2, 8, 13, 14, 16)),
++                ((8, 18, 2, 11, 1, 21), (4, 6, 9, 10, 15, 19)),
++                ((16, 19, 2, 20, 1, 5), (3, 7, 12, 17, 18)),
++                ((17, 6, 3, 9, 8, 18), (0, 5, 11, 20, 21)),
++            ],
++            id="shuffled-keeps-historical-sampling",
++        ),
++        pytest.param(
++            "fold",
++            [
++                ((17, 21, 1, 14, 4, 16), (2, 3, 8, 9)),
++                ((21, 10, 4, 17, 5, 18), (0, 1, 6, 7, 12, 13, 15, 16)),
++                ((19, 21, 2, 1, 6, 8), (4, 5, 10, 11, 14)),
++                ((14, 16, 2, 1, 13, 3), (17, 18, 19, 20, 21)),
++            ],
++            id="predefined-resets-sampling-every-fold",
++        ),
++    ],
++)
++def test_classification_cross_validation_rows(fold_column, expected_splits):
++    # Training pools shrink, grow, then stay the same size. With seed 77,
++    # the last eligible row must be reachable in every predefined fold.
++    task = _cross_validation_task(
++        [2, 2, 1, 1, 3, 3, 2, 2, 1, 1, 3, 3, 2, 2, 3, 2, 2, 4, 4, 4, 4, 4]
++    )
++    task.fold_column_name = fold_column
++    recorder = _TrainSplitRecorder(task)
++    model = mteb.get_model("mteb/baseline-random-encoder")
++    task.evaluate(model, split="train", encode_kwargs={})
++
++    assert (
++        list(zip(recorder.indices, recorder.eval_indices, strict=True))
++        == expected_splits
++    )
++
++
++@pytest.mark.parametrize(
++    "folds", [[1, 2, 3], [1, 2, 3, 4, -1], [1, 2, 3, 4.5], [1, 2, 3, 4, None]]
++)
++def test_classification_rejects_invalid_folds(folds):
++    task = _cross_validation_task(folds)
++    task.fold_column_name = "fold"
++    model = mteb.get_model("mteb/baseline-random-encoder")
++    with pytest.raises(ValueError, match="fold IDs"):
++        task.evaluate(model, split="train", encode_kwargs={})
++
++
+ @pytest.mark.parametrize(
+     "task_cls", [MockLargeRegressionTask, MockLargeContinuousRegressionTask]
+ )

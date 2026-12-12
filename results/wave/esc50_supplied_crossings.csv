@@ -1,0 +1,6 @@
+a_row,b_row,a,b,a_src,b_src,a_label,b_label,a_fold,b_fold,a_rate,b_rate,a_channels,b_channels,a_subtype,b_subtype,a_frames,b_frames,same_grid,adjacent,timestamp_overlap,active_runs,best_frames,active_lags
+546,908,2-131943-A-38.wav,3-131943-A-37.wav,131943,131943,38,37,2,3,44100,44100,1,1,PCM_16,PCM_16,220500,220500,True,False,,0,0,
+551,915,2-134049-A-6.wav,3-134049-A-1.wav,134049,134049,6,1,2,3,44100,44100,1,1,PCM_16,PCM_16,220500,220500,True,False,,0,0,
+1543,1785,4-209698-A-37.wav,5-209698-A-38.wav,209698,209698,37,38,4,5,44100,44100,1,1,PCM_16,PCM_16,220500,220500,True,False,,0,0,
+1575,1888,4-234879-A-6.wav,5-234879-A-1.wav,234879,234879,6,1,4,5,44100,44100,1,1,PCM_16,PCM_16,220500,220500,True,False,,0,0,
+1575,1889,4-234879-A-6.wav,5-234879-B-1.wav,234879,234879,6,1,4,5,44100,44100,1,1,PCM_16,PCM_16,220500,220500,True,False,,0,0,

@@ -1,0 +1,12 @@
+{
+  "dataset": "esc50",
+  "columns": [
+    "filename",
+    "target",
+    "src_file",
+    "fold"
+  ],
+  "shards": 2,
+  "matching_rows": 2000,
+  "row_sha256": "f5936daa8562deabbe0a6f29859071413b695c2b6785ecc9222de5cd2b354519"
+}

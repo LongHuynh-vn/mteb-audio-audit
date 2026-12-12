@@ -1,0 +1,14 @@
+{
+  "dataset": "urbansound8K",
+  "columns": [
+    "slice_file_name",
+    "classID",
+    "fsID",
+    "fold",
+    "start",
+    "end"
+  ],
+  "shards": 16,
+  "matching_rows": 8732,
+  "row_sha256": "766cd43d15550014a4e2a9742746019e768ea39f6219abfae35f3ba6cbcfec6b"
+}
